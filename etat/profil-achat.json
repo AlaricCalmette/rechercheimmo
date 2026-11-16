@@ -1,0 +1,202 @@
+{
+  "rooms": {
+    "max": 10,
+    "min": 4
+  },
+  "budget": {
+    "max": 250000,
+    "min": 70000
+  },
+  "surface": {
+    "max": 260,
+    "min": 80
+  },
+  "version": 1,
+  "financing": {
+    "taux": 3,
+    "duree": 15,
+    "apport": 100000
+  },
+  "locations": [
+    "Partout en France"
+  ],
+  "updatedAt": "2026-11-16",
+  "repulsions": [
+    {
+      "theme": "travaux lourds sur réseaux (plomberie, chauffage)",
+      "pinned": false,
+      "weight": 2,
+      "redhibitory": false
+    }
+  ],
+  "preferences": [
+    {
+      "theme": "pierre apparente, bâti ancien de caractère",
+      "pinned": false,
+      "weight": 5,
+      "sources": [
+        "notes",
+        "photos"
+      ]
+    },
+    {
+      "theme": "poutres et charpente apparentes",
+      "pinned": false,
+      "weight": 5,
+      "sources": [
+        "notes",
+        "photos"
+      ]
+    },
+    {
+      "theme": "terrasse avec vue dégagée sur campagne",
+      "pinned": false,
+      "weight": 5,
+      "sources": [
+        "notes",
+        "photos"
+      ]
+    },
+    {
+      "theme": "fusion ancien et contemporain (verrières atelier)",
+      "pinned": false,
+      "weight": 5,
+      "sources": [
+        "notes",
+        "photos"
+      ]
+    },
+    {
+      "theme": "propre",
+      "pinned": true,
+      "weight": 4,
+      "sources": [
+        "user"
+      ]
+    },
+    {
+      "theme": "calme",
+      "pinned": true,
+      "weight": 4,
+      "sources": [
+        "user"
+      ]
+    },
+    {
+      "theme": "les sols avec du cachet et de qualité",
+      "pinned": true,
+      "weight": 4,
+      "sources": [
+        "user"
+      ]
+    },
+    {
+      "theme": "mur propre",
+      "pinned": true,
+      "weight": 4,
+      "sources": [
+        "user"
+      ]
+    },
+    {
+      "theme": "garage",
+      "pinned": true,
+      "weight": 4,
+      "sources": [
+        "user"
+      ]
+    },
+    {
+      "theme": "escalier ancien en bois à balustres",
+      "pinned": false,
+      "weight": 4,
+      "sources": [
+        "notes",
+        "photos"
+      ]
+    },
+    {
+      "theme": "menuiseries claires sur pierre",
+      "pinned": false,
+      "weight": 4,
+      "sources": [
+        "photos"
+      ]
+    },
+    {
+      "theme": "jardin arboré et fleuri",
+      "pinned": false,
+      "weight": 4,
+      "sources": [
+        "notes",
+        "photos"
+      ]
+    },
+    {
+      "theme": "maison de maître, moulures et cheminées marbre",
+      "pinned": false,
+      "weight": 4,
+      "sources": [
+        "notes",
+        "photos"
+      ]
+    },
+    {
+      "theme": "salon extérieur aménagé en pièce de vie",
+      "pinned": false,
+      "weight": 4,
+      "sources": [
+        "photos"
+      ]
+    },
+    {
+      "theme": "maison de ville historique à cour végétalisée",
+      "pinned": false,
+      "weight": 4,
+      "sources": [
+        "notes",
+        "photos"
+      ]
+    },
+    {
+      "theme": "cheminée / poêle à bois",
+      "pinned": false,
+      "weight": 3,
+      "sources": [
+        "notes",
+        "photos"
+      ]
+    },
+    {
+      "theme": "habitable, rafraîchissement cosmétique toléré",
+      "pinned": false,
+      "weight": 3,
+      "sources": [
+        "notes"
+      ]
+    },
+    {
+      "theme": "grange et dépendances en pierre",
+      "pinned": false,
+      "weight": 3,
+      "sources": [
+        "notes",
+        "photos"
+      ]
+    },
+    {
+      "theme": "piscine avec vue sur la campagne",
+      "pinned": false,
+      "weight": 3,
+      "sources": [
+        "photos"
+      ]
+    }
+  ],
+  "instructions": "commerçants de proximité établis de type fromagerie artisanale, boulangerie, boucherie, charcuterie, épicerie fine. biocoop accessible à velo; local vélo. pas de travaux de fond d'assainissement ni de grosse transformation d'agencement intérieur.  quelques rafraichissement possible de type refaire la cuisine; salle de bain. mur.",
+  "propertyTypes": [
+    "maison",
+    "appartement dernier étage"
+  ],
+  "analyzedListings": {}
+}

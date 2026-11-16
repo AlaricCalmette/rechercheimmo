@@ -1,0 +1,343 @@
+{
+  "rooms": {
+    "max": 11,
+    "min": 3
+  },
+  "budget": {
+    "max": 1800,
+    "min": 600
+  },
+  "surface": {
+    "max": 250,
+    "min": 60
+  },
+  "version": 1,
+  "locations": [
+    "Occitanie ouest — Aude (11), Haute-Garonne (31), Tarn (81), Ariège (09)",
+    "Gard (30) / Hérault (34)",
+    "Provence — Vaucluse (84), Bouches-du-Rhône (13), Drôme (26)",
+    "Sud-Ouest — Dordogne (24), Lot-et-Garonne (47), Lot (46), Tarn-et-Garonne (82), Gers (32)",
+    "Aveyron (12)",
+    "Gironde (33)",
+    "Hauts-de-France — Nord (59), Pas-de-Calais (62), Somme (80), Aisne (02)",
+    "Normandie — Seine-Maritime (76), Calvados (14), Manche (50)",
+    "Bretagne — Ille-et-Vilaine (35), Finistère (29), Morbihan (56), Côtes-d'Armor (22)",
+    "Val de Loire — Maine-et-Loire (49), Indre-et-Loire (37), Vienne (86)",
+    "Île-de-France — Hauts-de-Seine (92), Seine-et-Marne (77)",
+    "Allier (03)",
+    "Isère (38) — est lyonnais",
+    "Meurthe-et-Moselle (54)"
+  ],
+  "updatedAt": "2026-11-16",
+  "repulsions": [
+    {
+      "theme": "absence de parking / stationnement",
+      "pinned": false,
+      "weight": 3,
+      "redhibitory": false
+    },
+    {
+      "theme": "mitoyenneté ou lotissement dense",
+      "pinned": false,
+      "weight": 3,
+      "redhibitory": false
+    },
+    {
+      "theme": "logement trop exigu pour un couple",
+      "pinned": false,
+      "weight": 3,
+      "redhibitory": false
+    },
+    {
+      "theme": "carrelage moderne froid partout",
+      "pinned": false,
+      "weight": 3,
+      "redhibitory": false
+    },
+    {
+      "theme": "isolement excessif, loin des commerces",
+      "pinned": false,
+      "weight": 2,
+      "redhibitory": false
+    },
+    {
+      "theme": "escalier trop raide ou dangereux",
+      "pinned": false,
+      "weight": 2,
+      "redhibitory": false
+    },
+    {
+      "theme": "disponibilité trop lointaine",
+      "pinned": false,
+      "weight": 1,
+      "redhibitory": false
+    },
+    {
+      "theme": "atrium intérieur vitré atypique",
+      "pinned": false,
+      "weight": 1,
+      "redhibitory": false
+    }
+  ],
+  "preferences": [
+    {
+      "theme": "cuisine lumineuse",
+      "pinned": true,
+      "weight": 5,
+      "sources": [
+        "user"
+      ]
+    },
+    {
+      "theme": "une belle pièce à vivre",
+      "pinned": true,
+      "weight": 5,
+      "sources": [
+        "user"
+      ]
+    },
+    {
+      "theme": "pierre apparente et poutres, esprit grenier",
+      "pinned": false,
+      "weight": 5,
+      "sources": [
+        "notes",
+        "photos"
+      ]
+    },
+    {
+      "theme": "cuisine-séjour conviviale avec poêle ou cheminée",
+      "pinned": false,
+      "weight": 4,
+      "sources": [
+        "notes",
+        "photos"
+      ]
+    },
+    {
+      "theme": "séjour lumineux traversant, beaux volumes",
+      "pinned": false,
+      "weight": 5,
+      "sources": [
+        "notes",
+        "photos"
+      ]
+    },
+    {
+      "theme": "jardin et vue dégagée, sans vis-à-vis",
+      "pinned": false,
+      "weight": 5,
+      "sources": [
+        "notes",
+        "photos"
+      ]
+    },
+    {
+      "theme": "tomettes, carreaux de ciment ou parquet ancien",
+      "pinned": false,
+      "weight": 4,
+      "sources": [
+        "photos"
+      ]
+    },
+    {
+      "theme": "fusion ancien et contemporain (esprit atelier)",
+      "pinned": false,
+      "weight": 4,
+      "sources": [
+        "notes",
+        "photos"
+      ]
+    },
+    {
+      "theme": "escalier remarquable",
+      "pinned": false,
+      "weight": 4,
+      "sources": [
+        "photos"
+      ]
+    },
+    {
+      "theme": "façade en pierre de pays restaurée",
+      "pinned": false,
+      "weight": 4,
+      "sources": [
+        "notes",
+        "photos"
+      ]
+    },
+    {
+      "theme": "menuiseries claires sur pierre",
+      "pinned": false,
+      "weight": 4,
+      "sources": [
+        "photos"
+      ]
+    },
+    {
+      "theme": "maison de maître, moulures et cheminée marbre",
+      "pinned": false,
+      "weight": 4,
+      "sources": [
+        "notes",
+        "photos"
+      ]
+    },
+    {
+      "theme": "mas ou cadre provençal",
+      "pinned": false,
+      "weight": 4,
+      "sources": [
+        "notes",
+        "photos"
+      ]
+    },
+    {
+      "theme": "piscine avec vue sur la campagne",
+      "pinned": false,
+      "weight": 4,
+      "sources": [
+        "photos"
+      ]
+    },
+    {
+      "theme": "ouvertures anciennes remarquables (cintrées, lucarnes)",
+      "pinned": false,
+      "weight": 4,
+      "sources": [
+        "photos"
+      ]
+    },
+    {
+      "theme": "grand appartement ancien en dernier étage",
+      "pinned": false,
+      "weight": 4,
+      "sources": [
+        "notes",
+        "photos"
+      ]
+    },
+    {
+      "theme": "isolations",
+      "pinned": true,
+      "weight": 4,
+      "sources": [
+        "user"
+      ]
+    },
+    {
+      "theme": "garage",
+      "pinned": true,
+      "weight": 4,
+      "sources": [
+        "user"
+      ]
+    },
+    {
+      "theme": "une belle chambre à coucher",
+      "pinned": true,
+      "weight": 4,
+      "sources": [
+        "user"
+      ]
+    },
+    {
+      "theme": "un dressing",
+      "pinned": true,
+      "weight": 4,
+      "sources": [
+        "user"
+      ]
+    },
+    {
+      "theme": "une salle de bain baignoire et douche",
+      "pinned": true,
+      "weight": 4,
+      "sources": [
+        "user"
+      ]
+    },
+    {
+      "theme": "une entrée indépendante",
+      "pinned": true,
+      "weight": 4,
+      "sources": [
+        "user"
+      ]
+    },
+    {
+      "theme": "vue sur rivière / plan d'eau",
+      "pinned": false,
+      "weight": 4,
+      "sources": [
+        "notes",
+        "photos"
+      ]
+    },
+    {
+      "theme": "quartier historique avec commerces de charme",
+      "pinned": false,
+      "weight": 4,
+      "sources": [
+        "notes",
+        "photos"
+      ]
+    },
+    {
+      "theme": "salon extérieur aménagé en pièce de vie",
+      "pinned": false,
+      "weight": 4,
+      "sources": [
+        "photos"
+      ]
+    },
+    {
+      "theme": "dépendances et grange exploitables",
+      "pinned": false,
+      "weight": 4,
+      "sources": [
+        "notes",
+        "photos"
+      ]
+    },
+    {
+      "theme": "maison de plain-pied lumineuse",
+      "pinned": false,
+      "weight": 4,
+      "sources": [
+        "notes"
+      ]
+    },
+    {
+      "theme": "bord de mer ou proche de la côte",
+      "pinned": false,
+      "weight": 4,
+      "sources": [
+        "notes"
+      ]
+    },
+    {
+      "theme": "contemporain lumineux si jardin calme",
+      "pinned": false,
+      "weight": 3,
+      "sources": [
+        "notes",
+        "photos"
+      ]
+    },
+    {
+      "theme": "village vivable à pied",
+      "pinned": false,
+      "weight": 3,
+      "sources": [
+        "notes"
+      ]
+    }
+  ],
+  "instructions": "casanier nous aimons les beaux intérieurs sans voisinage nocif maison individuelle originale, environnement pas menaçant. mer. plage. rivière. forêt. on est grand on a besoin d'espace  on aime pas les sols moches",
+  "propertyTypes": [
+    "maison",
+    "appartement ancien de caractère (dernier étage / combles)"
+  ],
+  "analyzedListings": {}
+}
