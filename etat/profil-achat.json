@@ -20,10 +20,22 @@
   "locations": [
     "Partout en France"
   ],
-  "updatedAt": "2026-11-16",
+  "updatedAt": "2026-11-23",
   "repulsions": [
     {
       "theme": "travaux lourds sur réseaux (plomberie, chauffage)",
+      "pinned": false,
+      "weight": 2,
+      "redhibitory": false
+    },
+    {
+      "theme": "cuisine et salle de bain de piètre qualité",
+      "pinned": false,
+      "weight": 2,
+      "redhibitory": false
+    },
+    {
+      "theme": "pièce de rez-de-chaussée brute, type garage",
       "pinned": false,
       "weight": 2,
       "redhibitory": false
@@ -178,7 +190,7 @@
     {
       "theme": "grange et dépendances en pierre",
       "pinned": false,
-      "weight": 3,
+      "weight": 4,
       "sources": [
         "notes",
         "photos"
@@ -191,6 +203,32 @@
       "sources": [
         "photos"
       ]
+    },
+    {
+      "theme": "longère en pierre",
+      "pinned": false,
+      "weight": 4,
+      "sources": [
+        "notes",
+        "photos"
+      ]
+    },
+    {
+      "theme": "peu de voisinage proche",
+      "pinned": false,
+      "weight": 3,
+      "sources": [
+        "notes"
+      ]
+    },
+    {
+      "theme": "jardin simple et naturel, grands arbres",
+      "pinned": false,
+      "weight": 3,
+      "sources": [
+        "notes",
+        "photos"
+      ]
     }
   ],
   "instructions": "commerçants de proximité établis de type fromagerie artisanale, boulangerie, boucherie, charcuterie, épicerie fine. biocoop accessible à velo; local vélo. pas de travaux de fond d'assainissement ni de grosse transformation d'agencement intérieur.  quelques rafraichissement possible de type refaire la cuisine; salle de bain. mur.",
@@ -198,5 +236,27 @@
     "maison",
     "appartement dernier étage"
   ],
-  "analyzedListings": {}
+  "analyzedListings": {
+    "https://www.lesiteimmo.com/acheter/maison-5pieces/lezay-79120/34206727": {
+      "analyzedAt": "2026-11-23T08:00:00Z",
+      "notesThemes": [
+        "longère",
+        "peu de voisinage",
+        "jardin simple peu aménagé"
+      ],
+      "dislikeThemes": [
+        "cuisine et salle de bain à refaire",
+        "pièce de rez-de-chaussée type garage"
+      ],
+      "photoFindings": [
+        "longère en pierre calcaire de pays",
+        "volets bleus, porte bois peinte",
+        "cour gravillonnée",
+        "grands arbres (marronnier, fruitiers)",
+        "jardin en herbe simple",
+        "dépendance en pierre",
+        "toiture tuiles canal"
+      ]
+    }
+  }
 }

@@ -169,5 +169,3565 @@
     "reason": "exclu depuis la page candidats",
     "snapshot": null,
     "createdAt": "2026-11-13T14:49:14.621Z"
+  },
+  {
+    "id": "3db37f93-a1d4-4ae3-91e1-1e49cd60d43e",
+    "url": "https://www.french-property.com/fr/bien-a-vendre/3397-19001367034",
+    "title": "Charmante Maison Rénovée Avec Dépendances Et Vue Imprenable",
+    "source": "french-property",
+    "reason": "exclu depuis la page candidats",
+    "snapshot": {
+      "kind": "achat",
+      "price": 185809,
+      "rooms": "4 chambres",
+      "score": 100,
+      "reasons": "Maison en pierre entièrement rénovée en hameau paisible, avec vue panoramique sur la vallée, grande grange, garage double, four à pain et terrasse. Défaut : l'intérieur paraît plus moderne qu'ancien.",
+      "surface": "131 m²",
+      "location": "Saint-Aulaire (19130)",
+      "scoreDetails": [
+        {
+          "label": "pierre apparente, bâti ancien de caractère",
+          "points": 9
+        },
+        {
+          "label": "terrasse avec vue dégagée sur campagne",
+          "points": 9
+        },
+        {
+          "label": "garage",
+          "points": 7
+        },
+        {
+          "label": "grange et dépendances en pierre",
+          "points": 4
+        },
+        {
+          "label": "calme",
+          "points": 7
+        },
+        {
+          "label": "propre",
+          "points": 6
+        },
+        {
+          "label": "habitable, rafraîchissement cosmétique toléré",
+          "points": 4
+        },
+        {
+          "label": "poutres et charpente apparentes",
+          "points": 4
+        },
+        {
+          "label": "surface / pièces",
+          "points": 20
+        },
+        {
+          "label": "budget",
+          "points": 15
+        },
+        {
+          "label": "localisation",
+          "points": 15
+        }
+      ]
+    },
+    "createdAt": "2026-11-17T10:55:07.766Z"
+  },
+  {
+    "id": "7bc57ef9-29de-4978-8811-c18f3ebac568",
+    "url": "https://www.lesiteimmo.com/acheter/maison-7pieces/pierrefort-15230/33776620",
+    "title": "Maison de caractère 170 m² en cœur de village",
+    "source": "lesiteimmo",
+    "reason": "exclu depuis la page candidats",
+    "snapshot": {
+      "kind": "achat",
+      "price": 189000,
+      "rooms": "7 pièces, 4 chambres",
+      "score": 100,
+      "reasons": "Parquets anciens, tomettes, pierre apparente, poutres et moulures : tu as ici les beaux sols et le cachet que tu cherches, avec garage et commerces à pied. Défaut : pas de jardin, juste une petite cour.",
+      "surface": "170 m²",
+      "location": "Pierrefort (15230)",
+      "scoreDetails": [
+        {
+          "label": "pierre apparente, bâti ancien de caractère",
+          "points": 8
+        },
+        {
+          "label": "poutres et charpente apparentes",
+          "points": 8
+        },
+        {
+          "label": "les sols avec du cachet et de qualité",
+          "points": 6
+        },
+        {
+          "label": "maison de maître, moulures et cheminées marbre",
+          "points": 6
+        },
+        {
+          "label": "garage",
+          "points": 6
+        },
+        {
+          "label": "cheminée / poêle à bois",
+          "points": 5
+        },
+        {
+          "label": "habitable, rafraîchissement cosmétique toléré",
+          "points": 5
+        },
+        {
+          "label": "propre",
+          "points": 2
+        },
+        {
+          "label": "mur propre",
+          "points": 2
+        },
+        {
+          "label": "calme",
+          "points": 2
+        },
+        {
+          "label": "surface / pièces",
+          "points": 20
+        },
+        {
+          "label": "budget",
+          "points": 15
+        },
+        {
+          "label": "localisation",
+          "points": 15
+        }
+      ]
+    },
+    "createdAt": "2026-11-17T10:55:18.884Z"
+  },
+  {
+    "id": "63a71684-9e89-4768-892f-c0d67edf39d4",
+    "url": "https://www.lesiteimmo.com/acheter/maison-6pieces/ydes-15210/34000673",
+    "title": "Maison de caractère années 1930, moulures et parquet",
+    "source": "lesiteimmo",
+    "reason": "exclu depuis la page candidats",
+    "snapshot": {
+      "kind": "achat",
+      "price": 110000,
+      "rooms": "6 pièces, 5 chambres",
+      "score": 100,
+      "reasons": "Moulures d'époque, hauts plafonds, parquet et cheminée, avec grand garage, cave et un terrain clos joliment arboré de 923 m², commerces à proximité. Défaut : simple vitrage, et l'annonce prévoit un rafraîchissement.",
+      "surface": "168 m²",
+      "location": "Ydes (15210)",
+      "scoreDetails": [
+        {
+          "label": "maison de maître, moulures et cheminées marbre",
+          "points": 10
+        },
+        {
+          "label": "les sols avec du cachet et de qualité",
+          "points": 10
+        },
+        {
+          "label": "cheminée / poêle à bois",
+          "points": 6
+        },
+        {
+          "label": "garage",
+          "points": 9
+        },
+        {
+          "label": "jardin arboré et fleuri",
+          "points": 9
+        },
+        {
+          "label": "habitable, rafraîchissement cosmétique toléré",
+          "points": 6
+        },
+        {
+          "label": "surface / pièces",
+          "points": 20
+        },
+        {
+          "label": "budget",
+          "points": 15
+        },
+        {
+          "label": "localisation",
+          "points": 15
+        }
+      ]
+    },
+    "createdAt": "2026-11-17T10:55:25.655Z"
+  },
+  {
+    "id": "16f1fd85-e65d-4f71-be7e-199e651162ab",
+    "url": "https://www.lesiteimmo.com/acheter/maison-5pieces/ladapeyre-23270/34006917",
+    "title": "Authentique maison creusoise en pierre au calme",
+    "source": "lesiteimmo",
+    "reason": "exclu depuis la page candidats",
+    "snapshot": {
+      "kind": "achat",
+      "price": 114500,
+      "rooms": "5 pièces, 4 chambres",
+      "score": 100,
+      "reasons": "Poutres, murs en pierre, cheminée et poêle à bois, au fond d'une impasse sans vis-à-vis, avec un terrain arboré de 2 600 m² et un assainissement conforme. Défaut : simple vitrage et DPE F, à améliorer.",
+      "surface": "125 m²",
+      "location": "Ladapeyre (23270)",
+      "scoreDetails": [
+        {
+          "label": "pierre apparente, bâti ancien de caractère",
+          "points": 9
+        },
+        {
+          "label": "poutres et charpente apparentes",
+          "points": 9
+        },
+        {
+          "label": "cheminée / poêle à bois",
+          "points": 5
+        },
+        {
+          "label": "calme",
+          "points": 8
+        },
+        {
+          "label": "jardin arboré et fleuri",
+          "points": 8
+        },
+        {
+          "label": "habitable, rafraîchissement cosmétique toléré",
+          "points": 5
+        },
+        {
+          "label": "menuiseries claires sur pierre",
+          "points": 3
+        },
+        {
+          "label": "mur propre",
+          "points": 3
+        },
+        {
+          "label": "surface / pièces",
+          "points": 20
+        },
+        {
+          "label": "budget",
+          "points": 15
+        },
+        {
+          "label": "localisation",
+          "points": 15
+        }
+      ]
+    },
+    "createdAt": "2026-11-17T10:55:30.902Z"
+  },
+  {
+    "id": "e6efd853-42ee-40b1-ac0d-066d1b24f8c4",
+    "url": "https://www.french-property.com/fr/bien-a-vendre/1-IFPC47239",
+    "title": "Magnifique Et Spacieuse Maison De Maître Rénovée Vers 1873, Vue Panoramique Massif Central Et Gîte 2 Chambres",
+    "source": "french-property",
+    "reason": "exclu depuis la page candidats",
+    "snapshot": {
+      "kind": "achat",
+      "price": 245000,
+      "rooms": "4 chambres",
+      "score": 100,
+      "reasons": "Maison de maître de 1873 entièrement rénovée en gardant ses éléments d'époque, avec vue panoramique sur le Massif Central, et épicerie et boulangerie à 5 minutes à pied. Défaut : le prix est au plafond de ton budget, et le garage n'est pas confirmé.",
+      "surface": "200 m²",
+      "location": "Goulles (19430)",
+      "scoreDetails": [
+        {
+          "label": "maison de maître, moulures et cheminées marbre",
+          "points": 10
+        },
+        {
+          "label": "terrasse avec vue dégagée sur campagne",
+          "points": 13
+        },
+        {
+          "label": "propre",
+          "points": 10
+        },
+        {
+          "label": "habitable, rafraîchissement cosmétique toléré",
+          "points": 7
+        },
+        {
+          "label": "garage",
+          "points": 5
+        },
+        {
+          "label": "les sols avec du cachet et de qualité",
+          "points": 5
+        },
+        {
+          "label": "surface / pièces",
+          "points": 20
+        },
+        {
+          "label": "budget",
+          "points": 15
+        },
+        {
+          "label": "localisation",
+          "points": 15
+        }
+      ]
+    },
+    "createdAt": "2026-11-17T10:55:54.448Z"
+  },
+  {
+    "id": "7d4e67a7-e129-4603-845e-0ab303a34e5e",
+    "url": "https://www.french-property.com/fr/bien-a-vendre/1634-BVI86013",
+    "title": "Maison en pierre avec garage double et terrasses",
+    "source": "french-property",
+    "reason": "exclu depuis la page candidats",
+    "snapshot": {
+      "kind": "achat",
+      "price": 162000,
+      "rooms": "5 pièces, 3 chambres",
+      "score": 98,
+      "reasons": "Maison en pierre vendue meublée à Gignac, pierres apparentes, garage double, grande cave, deux terrasses et séjour ouvert sur la campagne. Préférences fortes matchées : pierre apparente, poutres & charpente apparentes, esprit grenier, terrasse & vue dégagée sur nature. Aucun défaut rédhibitoire.",
+      "surface": "66 m²",
+      "location": "Gignac (46600)",
+      "scoreDetails": [
+        {
+          "label": "pierre apparente / bâti ancien de caractère (calcaire blond du Quercy-Périgord, galets/moellons du Gers, pierre+brique marmandais)",
+          "points": 10
+        },
+        {
+          "label": "poutres & charpente apparentes, esprit grenier / combles aménagés",
+          "points": 10
+        },
+        {
+          "label": "terrasse & vue dégagée sur nature/campagne, calme sans vis-à-vis",
+          "points": 10
+        },
+        {
+          "label": "garage",
+          "points": 8
+        },
+        {
+          "label": "jardin arboré & fleuri, plantes grimpantes (glycine, rosiers, lavande, oliviers, figuiers)",
+          "points": 8
+        },
+        {
+          "label": "cheminée / poêle à bois",
+          "points": 6
+        },
+        {
+          "label": "surface / pièces",
+          "points": 18
+        },
+        {
+          "label": "budget",
+          "points": 15
+        },
+        {
+          "label": "localisation",
+          "points": 13
+        }
+      ]
+    },
+    "createdAt": "2026-11-17T10:56:08.226Z"
+  },
+  {
+    "id": "316de06d-e12e-4847-bc42-09e58b164eed",
+    "url": "https://www.lesiteimmo.com/acheter/maison-5pieces/loudun-86200/34197626",
+    "title": "Maison de maître en tuffeau, Loudun",
+    "source": "lesiteimmo",
+    "reason": "exclu depuis la page candidats",
+    "snapshot": {
+      "kind": "achat",
+      "price": 223900,
+      "rooms": "5 pièces, 3 chambres",
+      "score": 100,
+      "reasons": "Une maison de maître bien entretenue, avec toiture refaite, isolation et tout-à-l'égout, des poutres au dernier étage et un jardin clos avec puits, près des commerces. Défaut : tu n'as qu'un porche pour la voiture, pas de vrai garage.",
+      "surface": "143 m²",
+      "location": "Loudun (86200)",
+      "scoreDetails": [
+        {
+          "label": "maison de maître, moulures et cheminées marbre",
+          "points": 10
+        },
+        {
+          "label": "poutres et charpente apparentes",
+          "points": 13
+        },
+        {
+          "label": "propre",
+          "points": 10
+        },
+        {
+          "label": "habitable, rafraîchissement cosmétique toléré",
+          "points": 7
+        },
+        {
+          "label": "jardin arboré et fleuri",
+          "points": 5
+        },
+        {
+          "label": "les sols avec du cachet et de qualité",
+          "points": 5
+        },
+        {
+          "label": "surface / pièces",
+          "points": 20
+        },
+        {
+          "label": "budget",
+          "points": 15
+        },
+        {
+          "label": "localisation",
+          "points": 15
+        }
+      ]
+    },
+    "createdAt": "2026-11-17T10:56:18.828Z"
+  },
+  {
+    "id": "bae8a0ee-b084-4e6b-b07b-000e59142c15",
+    "url": "https://beauxvillages.com/fr/acheter/biens-a-vendre/bvi75875",
+    "title": "Maison en pierre avec grange et vue dégagée 107 m²",
+    "source": "beauxvillages",
+    "reason": "exclu depuis la page candidats",
+    "snapshot": {
+      "kind": "achat",
+      "price": 239900,
+      "rooms": "3 pièces, 1 chambre",
+      "score": 88,
+      "reasons": "Maison en pierre avec grange en pierre (66 m²), four à pain, puits et vues dégagées sur près de 5000 m²: beau bâti rural pierre, mais une seule chambre. Préférences fortes matchées : pierre apparente, terrasse & vue dégagée sur nature, jardin arboré & fleuri, plantes grimpantes. Aucun défaut rédhibitoire.",
+      "surface": "107 m²",
+      "location": "Lanuéjouls (12), proche Villefranche-de-Rouergue",
+      "scoreDetails": [
+        {
+          "label": "pierre apparente / bâti ancien de caractère (calcaire blond du Quercy-Périgord, galets/moellons du Gers, pierre+brique marmandais)",
+          "points": 11
+        },
+        {
+          "label": "terrasse & vue dégagée sur nature/campagne, calme sans vis-à-vis",
+          "points": 11
+        },
+        {
+          "label": "jardin arboré & fleuri, plantes grimpantes (glycine, rosiers, lavande, oliviers, figuiers)",
+          "points": 9
+        },
+        {
+          "label": "corps de ferme / grange & dépendances en pierre exploitables (cour, annexes)",
+          "points": 7
+        },
+        {
+          "label": "cheminée / poêle à bois",
+          "points": 7
+        },
+        {
+          "label": "surface / pièces",
+          "points": 17
+        },
+        {
+          "label": "budget",
+          "points": 15
+        },
+        {
+          "label": "localisation",
+          "points": 11
+        }
+      ]
+    },
+    "createdAt": "2026-11-17T10:56:42.146Z"
+  },
+  {
+    "id": "dfa2da6f-35d1-43ff-86a2-bb9dada417d1",
+    "url": "https://www.lesiteimmo.com/acheter/maison-7pieces/saint-amans-des-cots-12460/34164633",
+    "title": "Authentique maison en pierre au cœur de la nature, toiture en lauzes",
+    "source": "lesiteimmo",
+    "reason": "exclu depuis la page candidats",
+    "snapshot": {
+      "kind": "achat",
+      "price": 208000,
+      "rooms": "7 pièces, 4 chambres",
+      "score": 87,
+      "reasons": "Vérifiée en ligne. Murs en pierre authentiques et toiture traditionnelle en lauzes, terrasses privatives, aucun vis-à-vis et cadre calme (deux traits que tu as fixés) : pierre + calme + extérieur. Stationnement et remise mais pas de garage fermé.",
+      "surface": "124 m²",
+      "location": "Saint-Amans-des-Cots (12460)",
+      "scoreDetails": null
+    },
+    "createdAt": "2026-11-17T10:56:47.061Z"
+  },
+  {
+    "id": "0a9b3809-69c1-456f-85b7-bbb790217f84",
+    "url": "https://www.lesiteimmo.com/acheter/maison-4pieces/lalinde-24150/34190697",
+    "title": "Périgourdine entièrement rénovée - Lalinde",
+    "source": "lesiteimmo",
+    "reason": "exclu depuis la page candidats",
+    "snapshot": {
+      "kind": "achat",
+      "price": 234500,
+      "rooms": "4 pièces, 3 chambres",
+      "score": 83,
+      "reasons": "Périgourdine en très bon état (rénovation totale 2023/2024 = move-in ready, aucun gros travaux, ce que tu demandes). Terrasse 30 m² ouverte sur cuisine, grand jardin clos 3 030 m², garage + carport, cheminée insert. Pierre/poutres non confirmées dans l'annonce.",
+      "surface": "116 m²",
+      "location": "Lalinde (24150), Dordogne",
+      "scoreDetails": [
+        {
+          "label": "move-in ready (rafraîchissement cosmétique toléré)",
+          "points": 13
+        },
+        {
+          "label": "terrasse & vue dégagée / calme",
+          "points": 14
+        },
+        {
+          "label": "jardin arboré & fleuri",
+          "points": 10
+        },
+        {
+          "label": "garage",
+          "points": 12
+        },
+        {
+          "label": "cheminée / poêle à bois",
+          "points": 8
+        },
+        {
+          "label": "surface / pièces",
+          "points": 18
+        },
+        {
+          "label": "budget",
+          "points": 13
+        }
+      ]
+    },
+    "createdAt": "2026-11-17T10:56:55.948Z"
+  },
+  {
+    "id": "14d305a6-02bd-451c-86e5-fcc7e3d817a0",
+    "url": "https://www.lesiteimmo.com/acheter/maison-5pieces/catus-46150/34119555",
+    "title": "Maison en pierre de 1800, grange et four à pain",
+    "source": "lesiteimmo",
+    "reason": "exclu depuis la page candidats",
+    "snapshot": {
+      "kind": "achat",
+      "price": 195000,
+      "rooms": "5 pièces, 3 chambres",
+      "score": 80,
+      "reasons": "Maison de 1800 en pierre, grange de 120 m², four à pain, cave, au calme sur 3 540 m² : pierre + dépendances + calme. Surface habitable modeste (95 m²) mais fort potentiel avec la grange.",
+      "surface": "95 m²",
+      "location": "Catus (46150)",
+      "scoreDetails": [
+        {
+          "label": "pierre apparente / bâti ancien de caractère",
+          "points": 22
+        },
+        {
+          "label": "corps de ferme / grange & dépendances en pierre",
+          "points": 12
+        },
+        {
+          "label": "calme",
+          "points": 9
+        },
+        {
+          "label": "jardin arboré & fleuri",
+          "points": 6
+        },
+        {
+          "label": "surface / pièces",
+          "points": 9
+        },
+        {
+          "label": "budget",
+          "points": 11
+        },
+        {
+          "label": "move-in ready / rafraîchissement cosmétique toléré",
+          "points": 11
+        }
+      ]
+    },
+    "createdAt": "2026-11-17T10:58:48.652Z"
+  },
+  {
+    "id": "1aaf0a22-2d47-47b5-9dfe-f0ddb356a65d",
+    "url": "https://www.lesiteimmo.com/acheter/maison-7pieces/condom-32100/34196535",
+    "title": "Maison 133 m², cheminée ouverte, garage, jardin 5 000 m²",
+    "source": "lesiteimmo",
+    "reason": "exclu depuis la page candidats",
+    "snapshot": {
+      "kind": "achat",
+      "price": 216000,
+      "rooms": "7 pièces, 5 chambres",
+      "score": 80,
+      "reasons": "Jardin arboré de 5 000 m², terrasse et balcon, garage, cheminée ouverte et puits : terrasse + garage + cheminée + beaux volumes (5 chambres), proche des commerces de Condom. Bâti pierre à confirmer.",
+      "surface": "133 m²",
+      "location": "Condom (32100), Gers",
+      "scoreDetails": [
+        {
+          "label": "terrasse & vue dégagée / calme",
+          "points": 14
+        },
+        {
+          "label": "cheminée / poêle à bois",
+          "points": 9
+        },
+        {
+          "label": "garage",
+          "points": 10
+        },
+        {
+          "label": "jardin arboré & fleuri",
+          "points": 8
+        },
+        {
+          "label": "surface / pièces",
+          "points": 20
+        },
+        {
+          "label": "budget",
+          "points": 11
+        },
+        {
+          "label": "localisation (Condom, commerces)",
+          "points": 8
+        }
+      ]
+    },
+    "createdAt": "2026-11-17T10:58:52.001Z"
+  },
+  {
+    "id": "787e0306-c75e-4130-b819-8bd51fa2fdc5",
+    "url": "https://www.lesiteimmo.com/acheter/maison-5pieces/espalion-12500/34174396",
+    "title": "Maison en pierre de 136 m² avec garage, cœur de ville d'Espalion",
+    "source": "lesiteimmo",
+    "reason": "exclu depuis la page candidats",
+    "snapshot": {
+      "kind": "achat",
+      "price": 223000,
+      "rooms": "5 pièces",
+      "score": 80,
+      "reasons": "Maison en pierre, jardin, terrasse et garage au cœur d'Espalion : pierre + terrasse + garage, dans un bourg vivant (commerces de proximité, un critère de tes consignes).",
+      "surface": "136 m²",
+      "location": "Espalion (12500)",
+      "scoreDetails": null
+    },
+    "createdAt": "2026-11-17T10:58:54.883Z"
+  },
+  {
+    "id": "9b77b34d-7267-41ce-b207-6ff6edd901a2",
+    "url": "https://www.lesiteimmo.com/acheter/maison-5pieces/cahors-46000/34197545",
+    "title": "Maison 124 m² avec piscine, parc 4 000 m², garage-atelier",
+    "source": "lesiteimmo",
+    "reason": "exclu depuis la page candidats",
+    "snapshot": {
+      "kind": "achat",
+      "price": 214000,
+      "rooms": "5 pièces, 4 chambres",
+      "score": 79,
+      "reasons": "Parc de 4 000 m² avec piscine, terrasse, garage-atelier indépendant et cheminée à insert : piscine + terrasse + garage + cheminée, 4 chambres, à Cahors (tous commerces). Bâti pierre à confirmer.",
+      "surface": "124 m²",
+      "location": "Cahors (46000), Lot",
+      "scoreDetails": [
+        {
+          "label": "terrasse & vue / calme",
+          "points": 12
+        },
+        {
+          "label": "piscine / bassin avec vue dégagée",
+          "points": 9
+        },
+        {
+          "label": "garage",
+          "points": 10
+        },
+        {
+          "label": "cheminée / poêle à bois (insert)",
+          "points": 8
+        },
+        {
+          "label": "surface / pièces",
+          "points": 18
+        },
+        {
+          "label": "budget",
+          "points": 11
+        },
+        {
+          "label": "localisation (Cahors, commerces)",
+          "points": 9
+        }
+      ]
+    },
+    "createdAt": "2026-11-17T10:58:58.280Z"
+  },
+  {
+    "id": "b9df416e-c490-41ea-afd6-155b03c1c92b",
+    "url": "https://www.lesiteimmo.com/acheter/maison-4pieces/beaumontois-en-perigord-24440/34192564",
+    "title": "Maison de campagne plain-pied, insert, jardin 3 600 m²",
+    "source": "lesiteimmo",
+    "reason": "exclu depuis la page candidats",
+    "snapshot": {
+      "kind": "achat",
+      "price": 169500,
+      "rooms": "4 pièces, 3 chambres",
+      "score": 79,
+      "reasons": "Plain-pied lumineux, insert bois, véranda, terrasse et garage, jardin de 3 600 m² au calme : terrasse + garage + cheminée + calme. Charme pierre à confirmer.",
+      "surface": "90 m²",
+      "location": "Beaumontois-en-Périgord (24440), Dordogne",
+      "scoreDetails": [
+        {
+          "label": "terrasse & vue / calme",
+          "points": 14
+        },
+        {
+          "label": "cheminée / poêle à bois (insert)",
+          "points": 9
+        },
+        {
+          "label": "garage",
+          "points": 10
+        },
+        {
+          "label": "jardin arboré & fleuri",
+          "points": 8
+        },
+        {
+          "label": "surface / pièces",
+          "points": 15
+        },
+        {
+          "label": "budget",
+          "points": 14
+        },
+        {
+          "label": "localisation (Périgord)",
+          "points": 9
+        }
+      ]
+    },
+    "createdAt": "2026-11-17T10:59:02.071Z"
+  },
+  {
+    "id": "5375308a-1398-4a62-8e03-4727ab0a01f4",
+    "url": "https://www.lesiteimmo.com/acheter/maison-5pieces/marciac-32230/34196555",
+    "title": "Maison 110 m², cheminée-insert, garage, jardin clos 2 200 m²",
+    "source": "lesiteimmo",
+    "reason": "exclu depuis la page candidats",
+    "snapshot": {
+      "kind": "achat",
+      "price": 165000,
+      "rooms": "5 pièces, 3 chambres",
+      "score": 80,
+      "reasons": "Jardin clos de 2 200 m², terrasse, garage et atelier, cheminée-insert : terrasse + garage + cheminée, à Marciac (village animé, commerces). Bon rapport surface/prix.",
+      "surface": "110 m²",
+      "location": "Marciac (32230), Gers",
+      "scoreDetails": [
+        {
+          "label": "terrasse & vue / calme",
+          "points": 12
+        },
+        {
+          "label": "cheminée / poêle à bois (insert)",
+          "points": 9
+        },
+        {
+          "label": "garage",
+          "points": 10
+        },
+        {
+          "label": "jardin arboré & fleuri",
+          "points": 8
+        },
+        {
+          "label": "surface / pièces",
+          "points": 18
+        },
+        {
+          "label": "budget",
+          "points": 14
+        },
+        {
+          "label": "localisation (Marciac, commerces)",
+          "points": 9
+        }
+      ]
+    },
+    "createdAt": "2026-11-17T10:59:04.984Z"
+  },
+  {
+    "id": "e7da4c94-2fdc-4649-ae16-320890f7a58e",
+    "url": "https://www.lesiteimmo.com/acheter/maison-5pieces/margouet-meymes-32290/34094134",
+    "title": "Ferme gasconne en pierre, vue Pyrénées, dépendances",
+    "source": "lesiteimmo",
+    "reason": "exclu depuis la page candidats",
+    "snapshot": {
+      "kind": "achat",
+      "price": 175000,
+      "rooms": "5 pièces, 4 chambres",
+      "score": 79,
+      "reasons": "Ferme gasconne en pierre, vue sur les Pyrénées et les coteaux, cheminée, terrasse couverte, dépendances, garage, puits : pierre + vue dégagée + dépendances + garage, 4 chambres. ⚠️ À rénover.",
+      "surface": "106 m²",
+      "location": "Margouët-Meymes (32290)",
+      "scoreDetails": [
+        {
+          "label": "pierre apparente / bâti ancien de caractère",
+          "points": 20
+        },
+        {
+          "label": "terrasse & vue dégagée sur nature/campagne, calme",
+          "points": 20
+        },
+        {
+          "label": "corps de ferme / grange & dépendances en pierre",
+          "points": 10
+        },
+        {
+          "label": "garage",
+          "points": 8
+        },
+        {
+          "label": "surface / pièces",
+          "points": 11
+        },
+        {
+          "label": "budget",
+          "points": 13
+        },
+        {
+          "label": "move-in ready / projet à retaper accepté si beau bâti",
+          "points": -3
+        }
+      ]
+    },
+    "createdAt": "2026-11-17T10:59:09.629Z"
+  },
+  {
+    "id": "215ca444-e411-4810-a9c6-23a5673a8267",
+    "url": "https://www.lesiteimmo.com/acheter/maison-6pieces/lamonzie-saint-martin-24680/34117362",
+    "title": "Fermette restaurée, poutres, poêle, piscine et vue campagne",
+    "source": "lesiteimmo",
+    "reason": "exclu depuis la page candidats",
+    "snapshot": {
+      "kind": "achat",
+      "price": 269900,
+      "rooms": "6 pièces, 4 chambres",
+      "score": 79,
+      "reasons": "Fermette restaurée, poutres apparentes, poêle à granulés, piscine, pool house, terrasse couverte, vue campagne, jardin clos au calme : poutres + terrasse-vue + calme, move-in ready. Prix légèrement au-dessus du max (dans la tolérance +10 %).",
+      "surface": "173 m²",
+      "location": "Lamonzie-Saint-Martin (24680)",
+      "scoreDetails": [
+        {
+          "label": "poutres & charpente apparentes",
+          "points": 16
+        },
+        {
+          "label": "terrasse & vue dégagée sur nature/campagne, calme",
+          "points": 22
+        },
+        {
+          "label": "move-in ready / rafraîchissement cosmétique toléré",
+          "points": 10
+        },
+        {
+          "label": "piscine / bassin avec vue dégagée",
+          "points": 8
+        },
+        {
+          "label": "jardin arboré & fleuri",
+          "points": 7
+        },
+        {
+          "label": "surface / pièces",
+          "points": 13
+        },
+        {
+          "label": "budget",
+          "points": 3
+        }
+      ]
+    },
+    "createdAt": "2026-11-17T10:59:12.921Z"
+  },
+  {
+    "id": "fcb366f9-bbed-4a28-bc77-944742be8355",
+    "url": "https://www.lesiteimmo.com/acheter/maison-4pieces/larroque-engalin-32480/34164569",
+    "title": "Maison en pierre entre Condom et Lectoure",
+    "source": "lesiteimmo",
+    "reason": "exclu depuis la page candidats",
+    "snapshot": {
+      "kind": "achat",
+      "price": 184000,
+      "rooms": "4 pièces",
+      "score": 79,
+      "reasons": "Maison en pierre avec dépendance, jardin de 1 670 m², terrain de 4 600 m² : pierre + dépendance + jardin arboré dans la campagne gersoise. Terrasse/vue à confirmer.",
+      "surface": "164 m²",
+      "location": "Larroque-Engalin (32480)",
+      "scoreDetails": null
+    },
+    "createdAt": "2026-11-17T10:59:15.933Z"
+  },
+  {
+    "id": "e6178caa-bdb1-4c00-818d-48bfedaac46c",
+    "url": "https://www.lesiteimmo.com/acheter/maison-4pieces/villeneuve-sur-lot-47300/34196548",
+    "title": "Maison en pierre 95 m², deux terrasses, garage, annexe",
+    "source": "lesiteimmo",
+    "reason": "exclu depuis la page candidats",
+    "snapshot": {
+      "kind": "achat",
+      "price": 139900,
+      "rooms": "4 pièces, 3 chambres",
+      "score": 78,
+      "reasons": "Pierre, deux terrasses, garage, annexe et grenier aménageable de 60 m² (esprit grenier/combles), terrain clos arboré, présentée sans travaux. Point d'attention : vendue actuellement louée.",
+      "surface": "95 m²",
+      "location": "Villeneuve-sur-Lot (47300), Lot-et-Garonne",
+      "scoreDetails": [
+        {
+          "label": "pierre apparente / bâti ancien de caractère",
+          "points": 20
+        },
+        {
+          "label": "poutres & combles aménageables (grenier 60 m²)",
+          "points": 10
+        },
+        {
+          "label": "terrasse & vue / calme",
+          "points": 8
+        },
+        {
+          "label": "garage",
+          "points": 10
+        },
+        {
+          "label": "surface / pièces",
+          "points": 15
+        },
+        {
+          "label": "budget",
+          "points": 15
+        },
+        {
+          "label": "localisation (Villeneuve-sur-Lot)",
+          "points": 8
+        },
+        {
+          "label": "bien vendu loué (occupé)",
+          "points": -8
+        }
+      ]
+    },
+    "createdAt": "2026-11-17T10:59:19.191Z"
+  },
+  {
+    "id": "2979efd3-5458-416d-8b96-79418340e1f2",
+    "url": "https://www.lesiteimmo.com/acheter/maison-4pieces/barcelonne-du-gers-32720/34110481",
+    "title": "Ancien corps de ferme rénové avec dépendances",
+    "source": "lesiteimmo",
+    "reason": "exclu depuis la page candidats",
+    "snapshot": {
+      "kind": "achat",
+      "price": 228000,
+      "rooms": "4 pièces, 3 chambres",
+      "score": 78,
+      "reasons": "Ancien corps de ferme rénové, dépendances attenantes, jardin, terrasse, parking au calme : bâti ancien + dépendances + calme, en bon état. Pierre/poutres à confirmer à la visite.",
+      "surface": "156 m²",
+      "location": "Barcelonne-du-Gers (32720)",
+      "scoreDetails": [
+        {
+          "label": "pierre apparente / bâti ancien de caractère",
+          "points": 16
+        },
+        {
+          "label": "corps de ferme / grange & dépendances en pierre",
+          "points": 12
+        },
+        {
+          "label": "move-in ready / rafraîchissement cosmétique toléré",
+          "points": 10
+        },
+        {
+          "label": "calme",
+          "points": 9
+        },
+        {
+          "label": "salon / terrasse extérieur aménagé",
+          "points": 7
+        },
+        {
+          "label": "surface / pièces",
+          "points": 11
+        },
+        {
+          "label": "budget",
+          "points": 13
+        }
+      ]
+    },
+    "createdAt": "2026-11-17T10:59:24.270Z"
+  },
+  {
+    "id": "116bb6bc-1b9b-4ee8-a8ac-35f1ce859440",
+    "url": "https://www.lesiteimmo.com/acheter/maison-4pieces/villereal-47210/34177156",
+    "title": "Maison en pierre avec grange en pierre de 230 m²",
+    "source": "lesiteimmo",
+    "reason": "exclu depuis la page candidats",
+    "snapshot": {
+      "kind": "achat",
+      "price": 149000,
+      "rooms": "4 pièces, 3 chambres",
+      "score": 78,
+      "reasons": "Pierre et grange en pierre de 230 m² dans une bastide : pierre + grange exploitable, fort potentiel de caractère. Rénovation à prévoir (projet toléré si beau bâti).",
+      "surface": "135 m²",
+      "location": "Villeréal (47210)",
+      "scoreDetails": null
+    },
+    "createdAt": "2026-11-17T10:59:31.502Z"
+  },
+  {
+    "id": "b8027aea-f2f1-4ff3-afa5-17b4468766e7",
+    "url": "https://www.lesiteimmo.com/acheter/maison-8pieces/montricoux-82800/34157255",
+    "title": "Maison en pierre à rénover, grange et hangar, 1,7 ha",
+    "source": "lesiteimmo",
+    "reason": "exclu depuis la page candidats",
+    "snapshot": {
+      "kind": "achat",
+      "price": 210000,
+      "rooms": "8 pièces, 5 chambres",
+      "score": 77,
+      "reasons": "Maison en pierre, grange, hangar, cheminée, environnement calme sur 1,7 ha : pierre + dépendances + calme + beaux volumes (250 m², 5 chambres). ⚠️ À rénover.",
+      "surface": "250 m²",
+      "location": "Montricoux (82800)",
+      "scoreDetails": [
+        {
+          "label": "pierre apparente / bâti ancien de caractère",
+          "points": 20
+        },
+        {
+          "label": "corps de ferme / grange & dépendances en pierre",
+          "points": 12
+        },
+        {
+          "label": "calme",
+          "points": 9
+        },
+        {
+          "label": "cheminée / poêle à bois",
+          "points": 6
+        },
+        {
+          "label": "surface / pièces",
+          "points": 13
+        },
+        {
+          "label": "budget",
+          "points": 11
+        },
+        {
+          "label": "move-in ready / projet à retaper accepté si beau bâti",
+          "points": 6
+        }
+      ]
+    },
+    "createdAt": "2026-11-17T10:59:35.234Z"
+  },
+  {
+    "id": "b5238416-a8c3-4a1d-9c40-b47dd7da4147",
+    "url": "https://www.lesiteimmo.com/acheter/maison-10pieces/frayssinet-le-gelat-46250/34080316",
+    "title": "Demeure en pierre du XVIIIe avec tour, vue sur la vallée",
+    "source": "lesiteimmo",
+    "reason": "exclu depuis la page candidats",
+    "snapshot": {
+      "kind": "achat",
+      "price": 226000,
+      "rooms": "10 pièces, 4 chambres",
+      "score": 77,
+      "reasons": "Bâtisse en pierre du XVIIIe avec tour, deux logements, vue sur la vallée, charme ancien sur 2 210 m² : pierre + vue + maison de caractère. Agencement en deux logements à repenser.",
+      "surface": "185 m²",
+      "location": "Frayssinet-le-Gélat (46250)",
+      "scoreDetails": [
+        {
+          "label": "pierre apparente / bâti ancien de caractère",
+          "points": 22
+        },
+        {
+          "label": "terrasse & vue dégagée sur nature/campagne, calme",
+          "points": 18
+        },
+        {
+          "label": "maison de maître / bourgeoise",
+          "points": 9
+        },
+        {
+          "label": "surface / pièces",
+          "points": 11
+        },
+        {
+          "label": "budget",
+          "points": 11
+        },
+        {
+          "label": "hôtel particulier / maison de caractère",
+          "points": 6
+        }
+      ]
+    },
+    "createdAt": "2026-11-17T10:59:40.586Z"
+  },
+  {
+    "id": "113b4b7a-8cb9-4096-b526-e9f6ff2f9ddb",
+    "url": "https://www.lesiteimmo.com/acheter/maison-5pieces/puy-l-eveque-46700/34161511",
+    "title": "Maison de 130 m² avec vue dégagée et garage",
+    "source": "lesiteimmo",
+    "reason": "exclu depuis la page candidats",
+    "snapshot": {
+      "kind": "achat",
+      "price": 135000,
+      "rooms": "5 pièces",
+      "score": 77,
+      "reasons": "Vue dégagée, jardin, terrasse et garage, 130 m² : terrasse-vue + garage à prix contenu dans un beau village du Lot. Caractère pierre à confirmer.",
+      "surface": "130 m²",
+      "location": "Puy-l'Évêque (46700)",
+      "scoreDetails": null
+    },
+    "createdAt": "2026-11-17T10:59:44.077Z"
+  },
+  {
+    "id": "8052e247-f3bf-4ce9-9963-b494aebcef3b",
+    "url": "https://www.lesiteimmo.com/acheter/maison-9pieces/cahors-46000/34168250",
+    "title": "Maison familiale de 154 m² avec vue dominante",
+    "source": "lesiteimmo",
+    "reason": "exclu depuis la page candidats",
+    "snapshot": {
+      "kind": "achat",
+      "price": 195000,
+      "rooms": "9 pièces",
+      "score": 77,
+      "reasons": "Vue dominante, jardin, terrasse, balcon et garage à Cahors : terrasse-vue + garage + grands volumes, en ville (commerces à pied).",
+      "surface": "154 m²",
+      "location": "Cahors (46000)",
+      "scoreDetails": null
+    },
+    "createdAt": "2026-11-17T10:59:47.751Z"
+  },
+  {
+    "id": "484daead-0b84-4c49-b721-3145b3b24ccd",
+    "url": "https://www.lesiteimmo.com/acheter/maison-4pieces/montayral-47500/34192734",
+    "title": "Maison en pierre à rénover, dépendance, vue rivière",
+    "source": "lesiteimmo",
+    "reason": "exclu depuis la page candidats",
+    "snapshot": {
+      "kind": "achat",
+      "price": 105000,
+      "rooms": "4 pièces, 2 chambres",
+      "score": 76,
+      "reasons": "Pierre, dépendance non attenante de 70 m² avec garage, terrasse, jardin arboré et vue sur la rivière au calme : pierre + dépendance + terrasse + vue. Rénovation à prévoir (malus travaux modéré).",
+      "surface": "106 m²",
+      "location": "Montayral (47500), Lot-et-Garonne",
+      "scoreDetails": [
+        {
+          "label": "pierre apparente / bâti ancien de caractère",
+          "points": 20
+        },
+        {
+          "label": "corps de ferme / grange & dépendances",
+          "points": 10
+        },
+        {
+          "label": "terrasse & vue dégagée (rivière) / calme",
+          "points": 14
+        },
+        {
+          "label": "garage",
+          "points": 8
+        },
+        {
+          "label": "surface / pièces (2 ch.)",
+          "points": 12
+        },
+        {
+          "label": "budget",
+          "points": 15
+        },
+        {
+          "label": "travaux lourds / rénovation à prévoir",
+          "points": -6
+        },
+        {
+          "label": "localisation (vallée du Lot)",
+          "points": 8
+        }
+      ]
+    },
+    "createdAt": "2026-11-17T10:59:51.596Z"
+  },
+  {
+    "id": "70283190-777f-43b3-8753-0e952e41e1af",
+    "url": "https://www.lesiteimmo.com/acheter/maison-5pieces/saint-antonin-noble-val-82140/34141574",
+    "title": "Maison rénovée au centre historique, cheminées anciennes",
+    "source": "lesiteimmo",
+    "reason": "exclu depuis la page candidats",
+    "snapshot": {
+      "kind": "achat",
+      "price": 160000,
+      "rooms": "5 pièces, 3 chambres",
+      "score": 76,
+      "reasons": "Maison rénovée au cœur du centre historique de Saint-Antonin, plusieurs cheminées anciennes, vues sur la vallée, garage : maison de ville de caractère + cheminées + garage, move-in ready. Pas de jardin privatif.",
+      "surface": "120 m²",
+      "location": "Saint-Antonin-Noble-Val (82140)",
+      "scoreDetails": [
+        {
+          "label": "hôtel particulier / maison de ville de centre historique",
+          "points": 16
+        },
+        {
+          "label": "cheminée / poêle à bois",
+          "points": 8
+        },
+        {
+          "label": "terrasse & vue dégagée sur nature/campagne, calme",
+          "points": 14
+        },
+        {
+          "label": "garage",
+          "points": 9
+        },
+        {
+          "label": "move-in ready / rafraîchissement cosmétique toléré",
+          "points": 9
+        },
+        {
+          "label": "surface / pièces",
+          "points": 11
+        },
+        {
+          "label": "budget",
+          "points": 9
+        }
+      ]
+    },
+    "createdAt": "2026-11-17T10:59:54.861Z"
+  },
+  {
+    "id": "b7a5ee04-1efe-4bbe-a664-e2d61d407c54",
+    "url": "https://www.lesiteimmo.com/acheter/maison-2pieces/auzits-12390/34169294",
+    "title": "Grange de caractère en pierre à charpente apparente, 183 m²",
+    "source": "lesiteimmo",
+    "reason": "exclu depuis la page candidats",
+    "snapshot": {
+      "kind": "achat",
+      "price": 83000,
+      "rooms": "2 pièces (à aménager)",
+      "score": 76,
+      "reasons": "Pierre et charpente apparente, 183 m² avec jardin : grange de caractère à convertir (esprit grenier/combles aménagés), à très petit prix. Projet d'aménagement, pour qui veut du cachet brut.",
+      "surface": "183 m²",
+      "location": "Auzits (12390)",
+      "scoreDetails": null
+    },
+    "createdAt": "2026-11-17T10:59:58.082Z"
+  },
+  {
+    "id": "d84407b0-8a67-45b3-a07e-f8bdccf1ecf9",
+    "url": "https://www.lesiteimmo.com/acheter/maison-3pieces/concots-46260/34162179",
+    "title": "Maison en pierre avec vue sur la forêt et terrasse couverte",
+    "source": "lesiteimmo",
+    "reason": "exclu depuis la page candidats",
+    "snapshot": {
+      "kind": "achat",
+      "price": 103000,
+      "rooms": "3 pièces",
+      "score": 76,
+      "reasons": "Murs et cheminée en pierre, vue sur la forêt, terrasse couverte, jardin et abri-atelier : pierre + cheminée + terrasse-vue nature. Petite surface (60 m²).",
+      "surface": "60 m²",
+      "location": "Concots (46260)",
+      "scoreDetails": null
+    },
+    "createdAt": "2026-11-17T11:00:01.593Z"
+  },
+  {
+    "id": "08b0a6b3-8bdb-439b-9398-282a6af4605c",
+    "url": "https://www.lesiteimmo.com/acheter/maison-20pieces/fumel-47500/34190166",
+    "title": "Ancien moulin en pierre au bord de rivière - Fumel",
+    "source": "lesiteimmo",
+    "reason": "exclu depuis la page candidats",
+    "snapshot": {
+      "kind": "achat",
+      "price": 175000,
+      "rooms": "grand volume",
+      "score": 60,
+      "reasons": "Ancien moulin en pierre au bord de rivière (vue sur rivière + cachet patrimonial fort), dépendance, cheminée, jardin, au calme. MAIS 'à rénover' : malus travaux lourds. Projet de caractère pour qui accepte le chantier.",
+      "surface": "335 m²",
+      "location": "Fumel (47500), Lot-et-Garonne",
+      "scoreDetails": [
+        {
+          "label": "pierre apparente / bâti ancien de caractère",
+          "points": 18
+        },
+        {
+          "label": "calme & bord de rivière",
+          "points": 10
+        },
+        {
+          "label": "cheminée / jardin",
+          "points": 9
+        },
+        {
+          "label": "surface / pièces (grand volume)",
+          "points": 16
+        },
+        {
+          "label": "budget",
+          "points": 13
+        },
+        {
+          "label": "travaux lourds à prévoir (à rénover)",
+          "points": -10
+        }
+      ]
+    },
+    "createdAt": "2026-11-17T11:00:08.782Z"
+  },
+  {
+    "id": "bcba02cf-11de-4699-8fba-a724adfe8554",
+    "url": "https://www.lesiteimmo.com/acheter/maison-4pieces/sainte-livrade-sur-lot-47110/34178523",
+    "title": "Maison de ville en pierre, cheminée insert, véranda - Sainte-Livrade-sur-Lot",
+    "source": "lesiteimmo",
+    "reason": "exclu depuis la page candidats",
+    "snapshot": {
+      "kind": "achat",
+      "price": 214900,
+      "rooms": "7 pièces",
+      "score": 68,
+      "reasons": "Grande maison de ville en pierre (années 1980), cheminée à insert, terrasse, véranda, garage, balcon — gros volume pour le prix. Bâti pierre récent plus que d'époque. Annonce non vérifiée en détail.",
+      "surface": "310 m²",
+      "location": "Sainte-Livrade-sur-Lot (47110), Lot-et-Garonne",
+      "scoreDetails": [
+        {
+          "label": "pierre apparente / bâti de caractère",
+          "points": 13
+        },
+        {
+          "label": "terrasse",
+          "points": 9
+        },
+        {
+          "label": "cheminée / poêle à bois",
+          "points": 8
+        },
+        {
+          "label": "garage",
+          "points": 12
+        },
+        {
+          "label": "surface / pièces (grand volume)",
+          "points": 18
+        },
+        {
+          "label": "budget",
+          "points": 14
+        }
+      ]
+    },
+    "createdAt": "2026-11-17T11:00:12.445Z"
+  },
+  {
+    "id": "16d0d0e9-3071-44ae-a395-71585313c848",
+    "url": "https://www.lesiteimmo.com/acheter/maison-4pieces/reans-32800/34171049",
+    "title": "Propriété de plain-pied, terrain arboré - Réans",
+    "source": "lesiteimmo",
+    "reason": "exclu depuis la page candidats",
+    "snapshot": {
+      "kind": "achat",
+      "price": 247000,
+      "rooms": "4 pièces",
+      "score": 69,
+      "reasons": "Plain-pied lumineux avec terrasse, terrain arboré, cheminée, garage, au calme. Caractère pierre non mentionné (plutôt confort que cachet d'époque). Annonce non vérifiée en détail.",
+      "surface": "114 m²",
+      "location": "Réans (32800), Gers",
+      "scoreDetails": [
+        {
+          "label": "jardin arboré & fleuri",
+          "points": 11
+        },
+        {
+          "label": "terrasse & calme",
+          "points": 12
+        },
+        {
+          "label": "cheminée / poêle à bois",
+          "points": 8
+        },
+        {
+          "label": "garage",
+          "points": 12
+        },
+        {
+          "label": "surface / pièces",
+          "points": 16
+        },
+        {
+          "label": "budget",
+          "points": 12
+        }
+      ]
+    },
+    "createdAt": "2026-11-17T11:00:16.293Z"
+  },
+  {
+    "id": "175c1e29-9141-4095-88fe-8927c146e43c",
+    "url": "https://www.lesiteimmo.com/acheter/maison-4pieces/sarlat-la-caneda-24200/34188818",
+    "title": "Maison de ville rénovée avec jardin et terrasse - Sarlat",
+    "source": "lesiteimmo",
+    "reason": "exclu depuis la page candidats",
+    "snapshot": {
+      "kind": "achat",
+      "price": 230000,
+      "rooms": "4 pièces",
+      "score": 70,
+      "reasons": "Maison de ville rénovée (move-in ready) avec jardin, terrasse et garage, en plein Sarlat — ville médiévale à commerces de charme (fromagerie/boulangerie/marché, idéal tes consignes). Surface 75 m² un peu sous ta fourchette (80 m² mini). Pierre/caractère à confirmer.",
+      "surface": "75 m²",
+      "location": "Sarlat-la-Canéda (24200), Dordogne",
+      "scoreDetails": [
+        {
+          "label": "move-in ready",
+          "points": 12
+        },
+        {
+          "label": "terrasse & jardin",
+          "points": 12
+        },
+        {
+          "label": "garage",
+          "points": 11
+        },
+        {
+          "label": "localisation (Sarlat, commerces de proximité)",
+          "points": 12
+        },
+        {
+          "label": "surface / pièces (sous mini)",
+          "points": 10
+        },
+        {
+          "label": "budget",
+          "points": 13
+        }
+      ]
+    },
+    "createdAt": "2026-11-17T11:00:19.037Z"
+  },
+  {
+    "id": "d1660f6f-24c0-4185-9c23-5629e13c1beb",
+    "url": "https://www.lesiteimmo.com/acheter/maison-3pieces/rudelle-46120/34167879",
+    "title": "Maison de caractère avec cantou - Rudelle",
+    "source": "lesiteimmo",
+    "reason": "exclu depuis la page candidats",
+    "snapshot": {
+      "kind": "achat",
+      "price": 99000,
+      "rooms": "4 pièces",
+      "score": 71,
+      "reasons": "Maison de caractère avec cantou (cheminée ancienne du Quercy, fort cachet d'époque), terrasse, cave, au calme. Prix très doux. Pierre/état à confirmer en photos. Annonce non vérifiée en détail.",
+      "surface": "120 m²",
+      "location": "Rudelle (46120), Lot",
+      "scoreDetails": [
+        {
+          "label": "pierre apparente / bâti ancien de caractère",
+          "points": 16
+        },
+        {
+          "label": "cheminée / poêle à bois (cantou)",
+          "points": 9
+        },
+        {
+          "label": "calme",
+          "points": 10
+        },
+        {
+          "label": "terrasse",
+          "points": 8
+        },
+        {
+          "label": "surface / pièces",
+          "points": 17
+        },
+        {
+          "label": "budget",
+          "points": 11
+        }
+      ]
+    },
+    "createdAt": "2026-11-17T11:00:21.660Z"
+  },
+  {
+    "id": "c2570bf5-25c3-4c0a-be36-1a76eacadd90",
+    "url": "https://www.lesiteimmo.com/acheter/maison-7pieces/la-coquille-24450/34194077",
+    "title": "Deux maisons communicantes en pierre, garage 90 m²",
+    "source": "lesiteimmo",
+    "reason": "exclu depuis la page candidats",
+    "snapshot": {
+      "kind": "achat",
+      "price": 119000,
+      "rooms": "7 pièces, 5 chambres",
+      "score": 72,
+      "reasons": "Pierres apparentes, grand garage de 90 m² sur deux niveaux et seconde maison (dépendance) à rénover, jardin : pierre + dépendance + garage + volumes (5 chambres). Seconde maison à retaper.",
+      "surface": "193 m²",
+      "location": "La Coquille (24450), Dordogne",
+      "scoreDetails": [
+        {
+          "label": "pierre apparente / bâti ancien de caractère",
+          "points": 16
+        },
+        {
+          "label": "corps de ferme / grange & dépendances",
+          "points": 10
+        },
+        {
+          "label": "garage",
+          "points": 10
+        },
+        {
+          "label": "surface / pièces",
+          "points": 18
+        },
+        {
+          "label": "budget",
+          "points": 15
+        },
+        {
+          "label": "travaux (2de maison à rénover)",
+          "points": -5
+        },
+        {
+          "label": "localisation (Périgord vert)",
+          "points": 8
+        }
+      ]
+    },
+    "createdAt": "2026-11-17T11:00:25.197Z"
+  },
+  {
+    "id": "38bf5fc2-086d-4593-9d61-66878370f125",
+    "url": "https://www.lesiteimmo.com/acheter/maison-4pieces/flaujac-poujols-46090/34169215",
+    "title": "Maison traditionnelle 115 m², terrasse, garage, hameau calme",
+    "source": "lesiteimmo",
+    "reason": "exclu depuis la page candidats",
+    "snapshot": {
+      "kind": "achat",
+      "price": 230000,
+      "rooms": "4 pièces, 3 chambres",
+      "score": 73,
+      "reasons": "Terrain de 3 500 m², terrasse, garage et cellier dans un hameau calme près de Cahors : terrasse + garage + calme. Cachet pierre à confirmer.",
+      "surface": "115 m²",
+      "location": "Flaujac-Poujols (46090), Lot",
+      "scoreDetails": [
+        {
+          "label": "terrasse & vue / calme",
+          "points": 14
+        },
+        {
+          "label": "garage",
+          "points": 10
+        },
+        {
+          "label": "jardin / terrain",
+          "points": 6
+        },
+        {
+          "label": "surface / pièces",
+          "points": 17
+        },
+        {
+          "label": "budget",
+          "points": 9
+        },
+        {
+          "label": "localisation (près Cahors)",
+          "points": 8
+        }
+      ]
+    },
+    "createdAt": "2026-11-17T11:00:28.171Z"
+  },
+  {
+    "id": "fef3cb68-a9d9-41c6-9c3a-cc7ac4e92789",
+    "url": "https://www.lesiteimmo.com/acheter/maison-6pieces/les-eyzies-24620/34175114",
+    "title": "Maison avec appartement indépendant, terrasse et grand garage",
+    "source": "lesiteimmo",
+    "reason": "exclu depuis la page candidats",
+    "snapshot": {
+      "kind": "achat",
+      "price": 189500,
+      "rooms": "6 pièces",
+      "score": 74,
+      "reasons": "Terrasse, grand garage, jardin et appartement indépendant au cœur du Périgord Noir : terrasse + garage + dépendance, dans un village très touristique de caractère. Pierre à confirmer.",
+      "surface": "142 m²",
+      "location": "Les Eyzies (24620)",
+      "scoreDetails": null
+    },
+    "createdAt": "2026-11-17T11:00:31.275Z"
+  },
+  {
+    "id": "9723caa9-464a-4aff-8b7e-becd1a10003d",
+    "url": "https://www.lesiteimmo.com/acheter/maison-6pieces/villeneuve-sur-lot-47300/34118340",
+    "title": "Maison en pierre avec jardin, garage et atelier",
+    "source": "lesiteimmo",
+    "reason": "exclu depuis la page candidats",
+    "snapshot": {
+      "kind": "achat",
+      "price": 234900,
+      "rooms": "6 pièces, 3 chambres",
+      "score": 74,
+      "reasons": "Maison en pierre, jardin, garage, atelier, buanderie, climatisation, charme ancien à Villeneuve-sur-Lot (zone familière du profil) : pierre + garage + volumes. Pas de vue dégagée ; prix haut de fourchette.",
+      "surface": "193 m²",
+      "location": "Villeneuve-sur-Lot (47300)",
+      "scoreDetails": [
+        {
+          "label": "pierre apparente / bâti ancien de caractère",
+          "points": 20
+        },
+        {
+          "label": "garage",
+          "points": 9
+        },
+        {
+          "label": "localisation (Villeneuve-sur-Lot, zone profil)",
+          "points": 12
+        },
+        {
+          "label": "jardin arboré & fleuri",
+          "points": 6
+        },
+        {
+          "label": "surface / pièces",
+          "points": 12
+        },
+        {
+          "label": "budget",
+          "points": 9
+        },
+        {
+          "label": "move-in ready / rafraîchissement cosmétique toléré",
+          "points": 6
+        }
+      ]
+    },
+    "createdAt": "2026-11-17T11:00:35.239Z"
+  },
+  {
+    "id": "ccc54cf1-36ad-4d86-b660-5c8d262f3916",
+    "url": "https://www.lesiteimmo.com/acheter/maison-5pieces/nogaro-32110/34171067",
+    "title": "Maison de village atypique triplex, cachet - proche Nogaro",
+    "source": "lesiteimmo",
+    "reason": "exclu depuis la page candidats",
+    "snapshot": {
+      "kind": "achat",
+      "price": 179000,
+      "rooms": "5 pièces",
+      "score": 74,
+      "reasons": "Maison de village atypique avec cachet, terrasse, jardin, DPE B (excellent — tes 'isolations' en location, bon signal de confort). Bâti ancien de caractère à confirmer. Annonce non vérifiée en détail.",
+      "surface": "160 m²",
+      "location": "Nogaro (32110), Gers",
+      "scoreDetails": [
+        {
+          "label": "pierre apparente / bâti ancien de caractère (cachet)",
+          "points": 15
+        },
+        {
+          "label": "terrasse & calme",
+          "points": 12
+        },
+        {
+          "label": "jardin arboré & fleuri",
+          "points": 9
+        },
+        {
+          "label": "move-in ready (DPE B)",
+          "points": 10
+        },
+        {
+          "label": "surface / pièces",
+          "points": 17
+        },
+        {
+          "label": "budget",
+          "points": 12
+        }
+      ]
+    },
+    "createdAt": "2026-11-17T11:00:38.460Z"
+  },
+  {
+    "id": "78d1f175-b017-45bf-811a-9c2bec66acaf",
+    "url": "https://www.lesiteimmo.com/acheter/maison-6pieces/gondrin-32330/34160260",
+    "title": "Maison en pierre restaurée avec vue panoramique",
+    "source": "lesiteimmo",
+    "reason": "exclu depuis la page candidats",
+    "snapshot": {
+      "kind": "achat",
+      "price": 118000,
+      "rooms": "6 pièces",
+      "score": 75,
+      "reasons": "Pierre restaurée, vue panoramique et cheminée, 133 m² : pierre + vue dégagée + cheminée à prix doux. Pas de jardin privatif annoncé.",
+      "surface": "133 m²",
+      "location": "Gondrin (32330)",
+      "scoreDetails": null
+    },
+    "createdAt": "2026-11-17T11:00:41.115Z"
+  },
+  {
+    "id": "71688463-a9f1-456b-92c3-f65804c40db5",
+    "url": "https://www.lesiteimmo.com/acheter/maison-4pieces/belcastel-12390/34170727",
+    "title": "Maison de caractère (vers 1800) au village de Belcastel",
+    "source": "lesiteimmo",
+    "reason": "exclu depuis la page candidats",
+    "snapshot": {
+      "kind": "achat",
+      "price": 125000,
+      "rooms": "4 pièces, 3 chambres",
+      "score": 75,
+      "reasons": "Maison de caractère de vers 1800 dans l'un des plus beaux villages de France, jardin, garage, cave sur 2 900 m² : bâti ancien + garage + jardin, cadre patrimonial exceptionnel. Pierre intérieure à confirmer.",
+      "surface": "100 m²",
+      "location": "Belcastel (12390)",
+      "scoreDetails": [
+        {
+          "label": "pierre apparente / bâti ancien de caractère",
+          "points": 16
+        },
+        {
+          "label": "hôtel particulier / maison de ville de centre historique",
+          "points": 12
+        },
+        {
+          "label": "garage",
+          "points": 9
+        },
+        {
+          "label": "jardin arboré & fleuri",
+          "points": 7
+        },
+        {
+          "label": "surface / pièces",
+          "points": 11
+        },
+        {
+          "label": "budget",
+          "points": 13
+        },
+        {
+          "label": "calme",
+          "points": 7
+        }
+      ]
+    },
+    "createdAt": "2026-11-17T11:00:45.319Z"
+  },
+  {
+    "id": "9050e2f7-304a-4f60-b81c-3fa5b61202f0",
+    "url": "https://www.lesiteimmo.com/acheter/maison-5pieces/houeilles-47420/34187515",
+    "title": "Charmante maison de caractère 4 chambres - Houeillès",
+    "source": "lesiteimmo",
+    "reason": "exclu depuis la page candidats",
+    "snapshot": {
+      "kind": "achat",
+      "price": 264000,
+      "rooms": "5 pièces, 4 chambres",
+      "score": 75,
+      "reasons": "Maison de caractère, insert bois, jardin arboré, garage + atelier, toiture récente (bon état) — profil 'caractère + jardin arboré + garage' bien couvert. Pierre et vue à confirmer. Annonce non vérifiée en détail.",
+      "surface": "145 m²",
+      "location": "Houeillès (47420), Lot-et-Garonne",
+      "scoreDetails": [
+        {
+          "label": "pierre apparente / bâti ancien de caractère",
+          "points": 15
+        },
+        {
+          "label": "jardin arboré & fleuri",
+          "points": 12
+        },
+        {
+          "label": "cheminée / poêle à bois",
+          "points": 8
+        },
+        {
+          "label": "garage",
+          "points": 12
+        },
+        {
+          "label": "surface / pièces",
+          "points": 18
+        },
+        {
+          "label": "budget",
+          "points": 10
+        }
+      ]
+    },
+    "createdAt": "2026-11-17T11:00:48.329Z"
+  },
+  {
+    "id": "7f8f2aab-e555-4d24-85f3-d9a496433018",
+    "url": "https://www.lesiteimmo.com/acheter/maison-7pieces/montcuq-en-quercy-blanc-46800/34170594",
+    "title": "Maison de campagne avec vue sur la nature",
+    "source": "lesiteimmo",
+    "reason": "exclu depuis la page candidats",
+    "snapshot": {
+      "kind": "achat",
+      "price": 220000,
+      "rooms": "7 pièces",
+      "score": 81,
+      "reasons": "Vue sur la nature, terrasse, balcon, jardin et garage, 160 m² : terrasse-vue campagne + garage + beaux volumes. Caractère pierre à confirmer.",
+      "surface": "160 m²",
+      "location": "Montcuq-en-Quercy-Blanc (46800)",
+      "scoreDetails": null
+    },
+    "createdAt": "2026-11-17T11:00:53.515Z"
+  },
+  {
+    "id": "93afab24-a0c5-4d53-9deb-e40f5da138ee",
+    "url": "https://www.lesiteimmo.com/acheter/maison-5pieces/tayrac-47270/34111604",
+    "title": "Maison en pierre avec piscine, dépendance et garage",
+    "source": "lesiteimmo",
+    "reason": "exclu depuis la page candidats",
+    "snapshot": {
+      "kind": "achat",
+      "price": 230000,
+      "rooms": "5 pièces, 4 chambres",
+      "score": 81,
+      "reasons": "Pierre, piscine, terrain de 2 800 m², puits, dépendance, garage, terrasse et jardin au calme : pierre + garage + piscine + calme, et 4 chambres. Caractère intérieur (poutres/sols) à confirmer à la visite.",
+      "surface": "145 m²",
+      "location": "Tayrac (47270)",
+      "scoreDetails": [
+        {
+          "label": "pierre apparente / bâti ancien de caractère",
+          "points": 20
+        },
+        {
+          "label": "garage",
+          "points": 9
+        },
+        {
+          "label": "calme",
+          "points": 9
+        },
+        {
+          "label": "piscine / bassin avec vue dégagée",
+          "points": 8
+        },
+        {
+          "label": "corps de ferme / grange & dépendances en pierre",
+          "points": 6
+        },
+        {
+          "label": "surface / pièces",
+          "points": 13
+        },
+        {
+          "label": "budget",
+          "points": 9
+        },
+        {
+          "label": "salon / terrasse extérieur aménagé",
+          "points": 7
+        }
+      ]
+    },
+    "createdAt": "2026-11-17T11:00:58.949Z"
+  },
+  {
+    "id": "470a821c-0d6d-4c49-a649-5827b5f50b0b",
+    "url": "https://www.lesiteimmo.com/acheter/maison-8pieces/saint-felix-de-villadeix-24510/34191539",
+    "title": "Maison de village en pierre, dépendances, jardin et puits",
+    "source": "lesiteimmo",
+    "reason": "exclu depuis la page candidats",
+    "snapshot": {
+      "kind": "achat",
+      "price": 249000,
+      "rooms": "8 pièces, 2 chambres",
+      "score": 81,
+      "reasons": "Maison de village en pierre avec terrasse couverte, garage, cave, puits et dépendances (carport/atelier, abri) : pierre + dépendances exploitables + terrasse + garage. Budget en haut de fourchette, 2 chambres.",
+      "surface": "120 m²",
+      "location": "Saint-Félix-de-Villadeix (24510), Dordogne",
+      "scoreDetails": [
+        {
+          "label": "pierre apparente / bâti ancien de caractère",
+          "points": 20
+        },
+        {
+          "label": "corps de ferme / grange & dépendances",
+          "points": 12
+        },
+        {
+          "label": "terrasse & vue / calme",
+          "points": 8
+        },
+        {
+          "label": "garage",
+          "points": 10
+        },
+        {
+          "label": "surface / pièces (2 ch.)",
+          "points": 12
+        },
+        {
+          "label": "budget (haut de fourchette)",
+          "points": 9
+        },
+        {
+          "label": "localisation (Périgord)",
+          "points": 10
+        }
+      ]
+    },
+    "createdAt": "2026-11-17T11:01:07.894Z"
+  },
+  {
+    "id": "a71ff6b6-0d0f-47f6-b648-f2750af87afc",
+    "url": "https://www.lesiteimmo.com/acheter/maison-3pieces/bassoues-32320/34188400",
+    "title": "Maison avec superbe vue sur la campagne gersoise",
+    "source": "lesiteimmo",
+    "reason": "exclu depuis la page candidats",
+    "snapshot": {
+      "kind": "achat",
+      "price": 162000,
+      "rooms": "3 pièces, 2 chambres",
+      "score": 83,
+      "reasons": "Superbe vue sur la campagne gersoise, grande terrasse plein sud, cheminée et garage, jardin arboré de 4 900 m² : terrasse + vue dégagée + calme, ta préférence n°1, avec garage. Pierre non confirmée (à confirmer).",
+      "surface": "84 m²",
+      "location": "Bassoues (32320), Gers",
+      "scoreDetails": [
+        {
+          "label": "terrasse & vue dégagée sur nature, calme",
+          "points": 20
+        },
+        {
+          "label": "cheminée / poêle à bois",
+          "points": 9
+        },
+        {
+          "label": "garage",
+          "points": 10
+        },
+        {
+          "label": "jardin arboré & fleuri",
+          "points": 8
+        },
+        {
+          "label": "surface / pièces (2 ch.)",
+          "points": 12
+        },
+        {
+          "label": "budget",
+          "points": 14
+        },
+        {
+          "label": "localisation (Gers)",
+          "points": 10
+        }
+      ]
+    },
+    "createdAt": "2026-11-17T11:01:12.916Z"
+  },
+  {
+    "id": "a58d8c4f-4eb6-4a9c-b52c-fce715dff414",
+    "url": "https://www.lesiteimmo.com/acheter/maison-7pieces/saint-gery-vers-46330/34156678",
+    "title": "Maison avec poutres apparentes et vue sur les falaises",
+    "source": "lesiteimmo",
+    "reason": "exclu depuis la page candidats",
+    "snapshot": {
+      "kind": "achat",
+      "price": 199000,
+      "rooms": "7 pièces",
+      "score": 84,
+      "reasons": "Poutres apparentes, terrasse et vue sur les falaises, beaux volumes (231 m²) : poutres + terrasse-vue, deux préférences fortes. Caractère pierre à confirmer à la visite.",
+      "surface": "231 m²",
+      "location": "Saint-Géry-Vers (46330)",
+      "scoreDetails": null
+    },
+    "createdAt": "2026-11-17T11:01:16.032Z"
+  },
+  {
+    "id": "cb5257dc-738e-42e8-9946-a6817b4aba82",
+    "url": "https://www.french-property.com/fr/bien-a-vendre/1658-15732-07092",
+    "title": "Maison en pierre de caractère avec vue 163 m²",
+    "source": "french-property",
+    "reason": "exclu depuis la page candidats",
+    "snapshot": {
+      "kind": "achat",
+      "price": 220500,
+      "rooms": "5 pièces, 4 chambres",
+      "score": 84,
+      "reasons": "Maison en pierre de caractère avec terrasses et vue dégagée sur le village médiéval et la campagne, poêle à bois: cœur du Rouergue pierre. Préférences fortes matchées : pierre apparente, terrasse & vue dégagée sur nature, jardin arboré & fleuri, plantes grimpantes. Aucun défaut rédhibitoire.",
+      "surface": "163 m²",
+      "location": "Villefranche-de-Rouergue (12200)",
+      "scoreDetails": [
+        {
+          "label": "pierre apparente / bâti ancien de caractère (calcaire blond du Quercy-Périgord, galets/moellons du Gers, pierre+brique marmandais)",
+          "points": 11
+        },
+        {
+          "label": "terrasse & vue dégagée sur nature/campagne, calme sans vis-à-vis",
+          "points": 11
+        },
+        {
+          "label": "jardin arboré & fleuri, plantes grimpantes (glycine, rosiers, lavande, oliviers, figuiers)",
+          "points": 9
+        },
+        {
+          "label": "cheminée / poêle à bois",
+          "points": 7
+        },
+        {
+          "label": "surface / pièces",
+          "points": 20
+        },
+        {
+          "label": "budget",
+          "points": 15
+        },
+        {
+          "label": "localisation",
+          "points": 11
+        }
+      ]
+    },
+    "createdAt": "2026-11-17T11:01:20.648Z"
+  },
+  {
+    "id": "83be6bd8-4bd7-4272-a9ea-e51de6257436",
+    "url": "https://www.lesiteimmo.com/acheter/maison-4pieces/saint-hilaire-d-estissac-24140/34197751",
+    "title": "Charmante maison en pierre 91 m² au calme, vue exceptionnelle",
+    "source": "lesiteimmo",
+    "reason": "exclu depuis la page candidats",
+    "snapshot": {
+      "kind": "achat",
+      "price": 210000,
+      "rooms": "4 pièces, 2 chambres",
+      "score": 84,
+      "reasons": "Maison en pierre avec vue exceptionnelle, jardin, terrasse et balcon sur un terrain de 5 400 m² au calme : pierre + terrasse + vue dégagée + calme, tes préférences essentielles. Seulement 2 chambres.",
+      "surface": "91 m²",
+      "location": "Saint-Hilaire-d'Estissac (24140), Dordogne",
+      "scoreDetails": [
+        {
+          "label": "pierre apparente / bâti ancien de caractère",
+          "points": 22
+        },
+        {
+          "label": "terrasse & vue dégagée sur nature, calme",
+          "points": 18
+        },
+        {
+          "label": "jardin arboré & fleuri",
+          "points": 8
+        },
+        {
+          "label": "surface / pièces (2 ch.)",
+          "points": 13
+        },
+        {
+          "label": "budget",
+          "points": 13
+        },
+        {
+          "label": "localisation (Périgord)",
+          "points": 10
+        }
+      ]
+    },
+    "createdAt": "2026-11-17T11:01:23.724Z"
+  },
+  {
+    "id": "5e82a99b-d74d-4222-b412-161f1aea6119",
+    "url": "https://www.lesiteimmo.com/acheter/maison-6pieces/cologne-32430/34193959",
+    "title": "Maison de village XIXe à poutres, tomettes et colombages",
+    "source": "lesiteimmo",
+    "reason": "exclu depuis la page candidats",
+    "snapshot": {
+      "kind": "achat",
+      "price": 189000,
+      "rooms": "6 pièces, 4 chambres",
+      "score": 89,
+      "reasons": "Poutres apparentes, tomettes et colombages du XIXe, cheminée fonctionnelle et terrasse : exactement le cachet ancien et les sols de qualité recherchés. Petit bémol : pas de garage mentionné.",
+      "surface": "260 m²",
+      "location": "Cologne (32430), Gers",
+      "scoreDetails": [
+        {
+          "label": "poutres & charpente apparentes",
+          "points": 22
+        },
+        {
+          "label": "les sols avec du cachet et de qualité (tomettes)",
+          "points": 12
+        },
+        {
+          "label": "maison de maître / bourgeoise (cheminée)",
+          "points": 9
+        },
+        {
+          "label": "terrasse & vue dégagée",
+          "points": 6
+        },
+        {
+          "label": "surface / pièces",
+          "points": 20
+        },
+        {
+          "label": "budget",
+          "points": 13
+        },
+        {
+          "label": "localisation (Gascogne, bâti de caractère)",
+          "points": 7
+        }
+      ]
+    },
+    "createdAt": "2026-11-17T11:01:30.776Z"
+  },
+  {
+    "id": "4a74b836-598a-4fa2-8574-e11ac759d4fe",
+    "url": "https://www.lesiteimmo.com/acheter/maison-4pieces/lavergne-47800/34178531",
+    "title": "Authentique maison en pierre avec vue dégagée sur la campagne",
+    "source": "lesiteimmo",
+    "reason": "exclu depuis la page candidats",
+    "snapshot": {
+      "kind": "achat",
+      "price": 153000,
+      "rooms": "4 pièces, 3 chambres",
+      "score": 90,
+      "reasons": "Vérifiée en ligne. Maison en pierre, vue dégagée sur la campagne, terrasse, grand jardin (3 985 m²) et garage de 20 m² : elle coche tes préférences essentielles (pierre, terrasse-vue campagne) et deux traits que tu as fixés (garage, calme). 176 m² habitables dans ta fourchette haute. Aucun défaut rédhibitoire.",
+      "surface": "176 m²",
+      "location": "Lavergne (47800)",
+      "scoreDetails": null
+    },
+    "createdAt": "2026-11-17T11:01:34.892Z"
+  },
+  {
+    "id": "bd347a7e-fbb3-4883-8f57-a6dc3277c2f2",
+    "url": "https://www.french-property.com/fr/bien-a-vendre/1687-252",
+    "title": "Maison en pierre du XVIe avec grange et vues 128 m²",
+    "source": "french-property",
+    "reason": "exclu depuis la page candidats",
+    "snapshot": {
+      "kind": "achat",
+      "price": 115500,
+      "rooms": "5 pièces, 3 chambres",
+      "score": 90,
+      "reasons": "Maison en pierre du XVIe siècle avec tour, grange de 90 m², jardin clos et belles vues sur la campagne charentaise, véranda et poêle: pépite pierre à petit prix. Préférences fortes matchées : pierre apparente, terrasse & vue dégagée sur nature, jardin arboré & fleuri, plantes grimpantes. Aucun défaut rédhibitoire.",
+      "surface": "128 m²",
+      "location": "Bonnes (16390)",
+      "scoreDetails": [
+        {
+          "label": "pierre apparente / bâti ancien de caractère (calcaire blond du Quercy-Périgord, galets/moellons du Gers, pierre+brique marmandais)",
+          "points": 11
+        },
+        {
+          "label": "terrasse & vue dégagée sur nature/campagne, calme sans vis-à-vis",
+          "points": 11
+        },
+        {
+          "label": "jardin arboré & fleuri, plantes grimpantes (glycine, rosiers, lavande, oliviers, figuiers)",
+          "points": 9
+        },
+        {
+          "label": "corps de ferme / grange & dépendances en pierre exploitables (cour, annexes)",
+          "points": 7
+        },
+        {
+          "label": "cheminée / poêle à bois",
+          "points": 7
+        },
+        {
+          "label": "surface / pièces",
+          "points": 20
+        },
+        {
+          "label": "budget",
+          "points": 15
+        },
+        {
+          "label": "localisation",
+          "points": 10
+        }
+      ]
+    },
+    "createdAt": "2026-11-17T11:02:09.266Z"
+  },
+  {
+    "id": "8649e997-3768-42f1-bb9d-9bb2e22116b2",
+    "url": "https://www.lesiteimmo.com/acheter/maison-4pieces/condom-32100/34180816",
+    "title": "Maison de ville 1900 rénovée avec terrasse 60 m²",
+    "source": "lesiteimmo",
+    "reason": "exclu depuis la page candidats",
+    "snapshot": {
+      "kind": "achat",
+      "price": 158000,
+      "rooms": "4 pièces, 3 chambres",
+      "score": 94,
+      "reasons": "Maison de ville de 1900 entièrement rénovée à Condom, parquet, cheminée, garage et terrasse d'environ 60 m²: maison de ville de caractère, propre et prête à vivre. Préférences fortes matchées : pierre apparente, les sols avec du cachet et de qualité, garage. Aucun défaut rédhibitoire.",
+      "surface": "128 m²",
+      "location": "Condom (32100)",
+      "scoreDetails": [
+        {
+          "label": "pierre apparente / bâti ancien de caractère (calcaire blond du Quercy-Périgord, galets/moellons du Gers, pierre+brique marmandais)",
+          "points": 10
+        },
+        {
+          "label": "les sols avec du cachet et de qualité",
+          "points": 8
+        },
+        {
+          "label": "garage",
+          "points": 8
+        },
+        {
+          "label": "jardin arboré & fleuri, plantes grimpantes (glycine, rosiers, lavande, oliviers, figuiers)",
+          "points": 8
+        },
+        {
+          "label": "hôtel particulier / maison de ville de centre historique à cour pavée végétalisée (glycine, gravier), bâti brique+pierre",
+          "points": 8
+        },
+        {
+          "label": "cheminée / poêle à bois",
+          "points": 6
+        },
+        {
+          "label": "surface / pièces",
+          "points": 20
+        },
+        {
+          "label": "budget",
+          "points": 15
+        },
+        {
+          "label": "localisation",
+          "points": 11
+        }
+      ]
+    },
+    "createdAt": "2026-11-17T11:02:17.585Z"
+  },
+  {
+    "id": "1e053bc4-9908-4b9c-8a5d-b0b07a4bc1f2",
+    "url": "https://beauxvillages.com/fr/acheter/biens-a-vendre/bvi86335",
+    "title": "Une grande maison originale et fabuleuse, idéalement située à la campagne",
+    "source": "beauxvillages",
+    "reason": "exclu depuis la page candidats",
+    "snapshot": {
+      "kind": "achat",
+      "price": 224995,
+      "rooms": "10 pièces, 4 chambres",
+      "score": 100,
+      "reasons": "Rénovée en gardant son caractère, avec une piscine chauffée sur un terrain à la campagne, des fruitiers, plusieurs terrasses, un garage et d'immenses granges. Défaut : La Souterraine et ses commerces sont à 12 minutes.",
+      "surface": "154 m²",
+      "location": "Bazelat (23160)",
+      "scoreDetails": [
+        {
+          "label": "propre",
+          "points": 8
+        },
+        {
+          "label": "piscine avec vue sur la campagne",
+          "points": 6
+        },
+        {
+          "label": "garage",
+          "points": 8
+        },
+        {
+          "label": "grange et dépendances en pierre",
+          "points": 6
+        },
+        {
+          "label": "jardin arboré et fleuri",
+          "points": 8
+        },
+        {
+          "label": "habitable, rafraîchissement cosmétique toléré",
+          "points": 6
+        },
+        {
+          "label": "pierre apparente, bâti ancien de caractère",
+          "points": 4
+        },
+        {
+          "label": "terrasse avec vue dégagée sur campagne",
+          "points": 4
+        },
+        {
+          "label": "surface / pièces",
+          "points": 20
+        },
+        {
+          "label": "budget",
+          "points": 15
+        },
+        {
+          "label": "localisation",
+          "points": 15
+        }
+      ]
+    },
+    "createdAt": "2026-11-17T11:02:25.424Z"
+  },
+  {
+    "id": "685095e5-bb45-4406-8073-76cf5e2397b4",
+    "url": "https://beauxvillages.com/fr/acheter/biens-a-vendre/bvi84378",
+    "title": "Grande maison en pierre avec deux grandes granges et jardins privés",
+    "source": "beauxvillages",
+    "reason": "exclu depuis la page candidats",
+    "snapshot": {
+      "kind": "achat",
+      "price": 224700,
+      "rooms": "7 pièces, 5 chambres",
+      "score": 100,
+      "reasons": "Grande maison en pierre avec deux granges en pierre, jardin clos très privé, et les gros travaux déjà faits (tout-à-l'égout, double vitrage, chauffage gaz), commerces de la ville de marché à pied. Défaut : classée « à rafraîchir ».",
+      "surface": "224 m²",
+      "location": "Aigre (16140)",
+      "scoreDetails": [
+        {
+          "label": "pierre apparente, bâti ancien de caractère",
+          "points": 15
+        },
+        {
+          "label": "grange et dépendances en pierre",
+          "points": 9
+        },
+        {
+          "label": "habitable, rafraîchissement cosmétique toléré",
+          "points": 9
+        },
+        {
+          "label": "maison de ville historique à cour végétalisée",
+          "points": 12
+        },
+        {
+          "label": "jardin arboré et fleuri",
+          "points": 5
+        },
+        {
+          "label": "surface / pièces",
+          "points": 20
+        },
+        {
+          "label": "budget",
+          "points": 15
+        },
+        {
+          "label": "localisation",
+          "points": 15
+        }
+      ]
+    },
+    "createdAt": "2026-11-17T11:02:30.978Z"
+  },
+  {
+    "id": "5dc238a4-6448-401d-ab3a-df8bf3e91d3c",
+    "url": "https://beauxvillages.com/fr/acheter/biens-a-vendre/bvi84501",
+    "title": "Grande maison de hameau avec maison d’amis dans un environnement paisible",
+    "source": "beauxvillages",
+    "reason": "exclu depuis la page candidats",
+    "snapshot": {
+      "kind": "achat",
+      "price": 199990,
+      "rooms": "9 pièces, 6 chambres",
+      "score": 100,
+      "reasons": "Jardins de plus de 2 500 m² avec vue imprenable, terrasse, garage, beaucoup d'arbres, cheminée à foyer ouvert et poêles à bois, en bon état. Défaut : Magnac-Laval et ses commerces sont à 10 minutes.",
+      "surface": "196 m²",
+      "location": "Saint-Léger-Magnazeix (87190)",
+      "scoreDetails": [
+        {
+          "label": "terrasse avec vue dégagée sur campagne",
+          "points": 10
+        },
+        {
+          "label": "garage",
+          "points": 8
+        },
+        {
+          "label": "jardin arboré et fleuri",
+          "points": 8
+        },
+        {
+          "label": "cheminée / poêle à bois",
+          "points": 6
+        },
+        {
+          "label": "calme",
+          "points": 8
+        },
+        {
+          "label": "habitable, rafraîchissement cosmétique toléré",
+          "points": 6
+        },
+        {
+          "label": "pierre apparente, bâti ancien de caractère",
+          "points": 4
+        },
+        {
+          "label": "surface / pièces",
+          "points": 20
+        },
+        {
+          "label": "budget",
+          "points": 15
+        },
+        {
+          "label": "localisation",
+          "points": 15
+        }
+      ]
+    },
+    "createdAt": "2026-11-17T11:02:35.892Z"
+  },
+  {
+    "id": "9d7f15a8-2b14-4559-a0f2-f405b70ae599",
+    "url": "https://www.lesiteimmo.com/acheter/maison-6pieces/causses-et-veyran-34490/34172441",
+    "title": "Maison de caractère de 1870 avec terrasse de 47 m² et 4 suites",
+    "source": "lesiteimmo",
+    "reason": "exclu depuis la page candidats",
+    "snapshot": {
+      "kind": "achat",
+      "price": 178500,
+      "rooms": "6 pièces, 5 chambres",
+      "score": 100,
+      "reasons": "Poutres apparentes, sol en terre cuite, cheminée en pierre et terrasse de 47 m², avec épicerie et bar-restaurant à pied. Défauts : les salles d'eau sont à moderniser, et c'est une vente interactive, donc le prix affiché est un prix de départ.",
+      "surface": "186 m²",
+      "location": "Causses-et-Veyran (34490)",
+      "scoreDetails": [
+        {
+          "label": "pierre apparente, bâti ancien de caractère",
+          "points": 10
+        },
+        {
+          "label": "poutres et charpente apparentes",
+          "points": 10
+        },
+        {
+          "label": "les sols avec du cachet et de qualité",
+          "points": 8
+        },
+        {
+          "label": "cheminée / poêle à bois",
+          "points": 6
+        },
+        {
+          "label": "maison de maître, moulures et cheminées marbre",
+          "points": 8
+        },
+        {
+          "label": "terrasse avec vue dégagée sur campagne",
+          "points": 5
+        },
+        {
+          "label": "habitable, rafraîchissement cosmétique toléré",
+          "points": 3
+        },
+        {
+          "label": "surface / pièces",
+          "points": 20
+        },
+        {
+          "label": "budget",
+          "points": 15
+        },
+        {
+          "label": "localisation",
+          "points": 15
+        }
+      ]
+    },
+    "createdAt": "2026-11-17T11:02:41.459Z"
+  },
+  {
+    "id": "72ce771a-c3b9-46e7-ae87-a864b7ec45b0",
+    "url": "https://www.french-property.com/fr/bien-a-vendre/1-IFPC46050",
+    "title": "Superbe Demeure Familiale/Maison De Retraite, Restaurée Avec Amour Il Y a 4/5 Ans, Avec Caractère Et Un Merveilleux « Es…",
+    "source": "french-property",
+    "reason": "exclu depuis la page candidats",
+    "snapshot": {
+      "kind": "achat",
+      "price": 184700,
+      "rooms": "4 chambres",
+      "score": 100,
+      "reasons": "Maison de maître restaurée il y a 4 ou 5 ans, avec cheminée d'origine, cour fermée et jardin clos plein sud, grange-atelier, à pied du centre, du marché et des commerces. Défaut : le terrain est petit (180 m²).",
+      "surface": "148 m²",
+      "location": "Montmorillon (86500)",
+      "scoreDetails": [
+        {
+          "label": "maison de maître, moulures et cheminées marbre",
+          "points": 12
+        },
+        {
+          "label": "maison de ville historique à cour végétalisée",
+          "points": 12
+        },
+        {
+          "label": "cheminée / poêle à bois",
+          "points": 8
+        },
+        {
+          "label": "habitable, rafraîchissement cosmétique toléré",
+          "points": 8
+        },
+        {
+          "label": "propre",
+          "points": 5
+        },
+        {
+          "label": "les sols avec du cachet et de qualité",
+          "points": 5
+        },
+        {
+          "label": "surface / pièces",
+          "points": 20
+        },
+        {
+          "label": "budget",
+          "points": 15
+        },
+        {
+          "label": "localisation",
+          "points": 15
+        }
+      ]
+    },
+    "createdAt": "2026-11-17T11:02:53.465Z"
+  },
+  {
+    "id": "9ce72b44-35f2-4373-a117-281919848845",
+    "url": "https://beauxvillages.com/fr/acheter/biens-a-vendre/bvi87450",
+    "title": "Maison 4 chambres impeccablement entretenue avec vue imprenable sur la campagne",
+    "source": "beauxvillages",
+    "reason": "exclu depuis la page candidats",
+    "snapshot": {
+      "kind": "achat",
+      "price": 235000,
+      "rooms": "7 pièces, 4 chambres",
+      "score": 100,
+      "reasons": "Impeccablement entretenue, avec vue sur les champs depuis chaque pièce, murs en pierre et cheminées d'origine, terrasse ensoleillée et poêle à bois. Défaut : hameau rural, le premier commerce est à 3 minutes.",
+      "surface": "189 m²",
+      "location": "Chives (17510)",
+      "scoreDetails": [
+        {
+          "label": "pierre apparente, bâti ancien de caractère",
+          "points": 10
+        },
+        {
+          "label": "terrasse avec vue dégagée sur campagne",
+          "points": 10
+        },
+        {
+          "label": "propre",
+          "points": 8
+        },
+        {
+          "label": "cheminée / poêle à bois",
+          "points": 6
+        },
+        {
+          "label": "habitable, rafraîchissement cosmétique toléré",
+          "points": 5
+        },
+        {
+          "label": "calme",
+          "points": 8
+        },
+        {
+          "label": "jardin arboré et fleuri",
+          "points": 3
+        },
+        {
+          "label": "surface / pièces",
+          "points": 20
+        },
+        {
+          "label": "budget",
+          "points": 15
+        },
+        {
+          "label": "localisation",
+          "points": 15
+        }
+      ]
+    },
+    "createdAt": "2026-11-17T11:03:01.115Z"
+  },
+  {
+    "id": "56507568-54fa-42f9-a02b-bd2935896918",
+    "url": "https://www.lesiteimmo.com/acheter/maison-5pieces/durban-sur-arize-09240/34156706",
+    "title": "Maison en pierre au calme avec vue sur les Pyrénées",
+    "source": "lesiteimmo",
+    "reason": "exclu depuis la page candidats",
+    "snapshot": {
+      "kind": "achat",
+      "price": 149000,
+      "rooms": "5 pièces, 4 chambres",
+      "score": 100,
+      "reasons": "Maison en pierre plein sud avec vue sur les Pyrénées, au calme sur les hauteurs, avec granges, dépendances, garage, terrasse et jardin. Défaut : l'annonce dit peu de choses sur l'intérieur, donc l'état est à vérifier.",
+      "surface": "150 m²",
+      "location": "Durban-sur-Arize (09240)",
+      "scoreDetails": [
+        {
+          "label": "pierre apparente, bâti ancien de caractère",
+          "points": 10
+        },
+        {
+          "label": "terrasse avec vue dégagée sur campagne",
+          "points": 10
+        },
+        {
+          "label": "calme",
+          "points": 8
+        },
+        {
+          "label": "garage",
+          "points": 8
+        },
+        {
+          "label": "grange et dépendances en pierre",
+          "points": 6
+        },
+        {
+          "label": "poutres et charpente apparentes",
+          "points": 5
+        },
+        {
+          "label": "habitable, rafraîchissement cosmétique toléré",
+          "points": 3
+        },
+        {
+          "label": "surface / pièces",
+          "points": 20
+        },
+        {
+          "label": "budget",
+          "points": 15
+        },
+        {
+          "label": "localisation",
+          "points": 15
+        }
+      ]
+    },
+    "createdAt": "2026-11-17T11:03:07.469Z"
+  },
+  {
+    "id": "5d8af1f2-8073-4237-ac88-470004d176b9",
+    "url": "https://www.lesiteimmo.com/acheter/maison-8pieces/rieux-minervois-11160/34213017",
+    "title": "Maison bourgeoise de caractère 210 m², moulures et cheminée",
+    "source": "lesiteimmo",
+    "reason": "exclu depuis la page candidats",
+    "snapshot": {
+      "kind": "achat",
+      "price": 225000,
+      "rooms": "8 pièces, 5 chambres",
+      "score": 100,
+      "reasons": "Une vraie maison bourgeoise avec moulures, cheminée et belle hauteur sous plafond, avec terrasse, jardin et grand garage, dans un village du Minervois. Défaut : rien n'indique de la pierre apparente à l'intérieur.",
+      "surface": "210 m²",
+      "location": "Rieux-Minervois (11160)",
+      "scoreDetails": [
+        {
+          "label": "maison de maître, moulures et cheminées marbre",
+          "points": 10
+        },
+        {
+          "label": "cheminée / poêle à bois",
+          "points": 8
+        },
+        {
+          "label": "garage",
+          "points": 10
+        },
+        {
+          "label": "calme",
+          "points": 10
+        },
+        {
+          "label": "jardin arboré et fleuri",
+          "points": 5
+        },
+        {
+          "label": "les sols avec du cachet et de qualité",
+          "points": 4
+        },
+        {
+          "label": "habitable, rafraîchissement cosmétique toléré",
+          "points": 3
+        },
+        {
+          "label": "surface / pièces",
+          "points": 20
+        },
+        {
+          "label": "budget",
+          "points": 15
+        },
+        {
+          "label": "localisation",
+          "points": 15
+        }
+      ]
+    },
+    "createdAt": "2026-11-17T11:04:02.728Z"
+  },
+  {
+    "id": "54123dad-20a3-491d-a05b-b76b28fa411b",
+    "url": "https://www.lesiteimmo.com/acheter/maison-6pieces/pouligny-saint-pierre-36300/34066236",
+    "title": "Maison de village de caractère prête à emménager",
+    "source": "lesiteimmo",
+    "reason": "exclu depuis la page candidats",
+    "snapshot": {
+      "kind": "achat",
+      "price": 129000,
+      "rooms": "6 pièces, 3 chambres",
+      "score": 100,
+      "reasons": "Saine, bien entretenue et sans travaux, avec de superbes poutres apparentes, près du Blanc et de la Brenne. Défauts : pas de garage et une petite terrasse.",
+      "surface": "119 m²",
+      "location": "Pouligny-Saint-Pierre (36300)",
+      "scoreDetails": [
+        {
+          "label": "poutres et charpente apparentes",
+          "points": 14
+        },
+        {
+          "label": "propre",
+          "points": 11
+        },
+        {
+          "label": "habitable, rafraîchissement cosmétique toléré",
+          "points": 8
+        },
+        {
+          "label": "calme",
+          "points": 11
+        },
+        {
+          "label": "pierre apparente, bâti ancien de caractère",
+          "points": 6
+        },
+        {
+          "label": "surface / pièces",
+          "points": 20
+        },
+        {
+          "label": "budget",
+          "points": 15
+        },
+        {
+          "label": "localisation",
+          "points": 15
+        }
+      ]
+    },
+    "createdAt": "2026-11-17T11:04:08.734Z"
+  },
+  {
+    "id": "723bbb3a-8e21-4604-94d8-20f86dc0e243",
+    "url": "https://www.lesiteimmo.com/acheter/maison-4pieces/fleure-86340/34130510",
+    "title": "Maison de charme rénovée, poutres, terrasse et garage 40 m²",
+    "source": "lesiteimmo",
+    "reason": "exclu depuis la page candidats",
+    "snapshot": {
+      "kind": "achat",
+      "price": 199000,
+      "rooms": "4 pièces, 3 chambres",
+      "score": 100,
+      "reasons": "Poutres apparentes, éléments en pierre, cheminée ouverte et poêle, et beaucoup de travaux récents (toiture, cuisine 2019, salle d'eau, tout-à-l'égout), avec une terrasse et un garage de 40 m². Défaut : 110 m² seulement, et les chambres de l'étage sont mansardées.",
+      "surface": "110 m²",
+      "location": "Fleuré (86340)",
+      "scoreDetails": [
+        {
+          "label": "poutres et charpente apparentes",
+          "points": 10
+        },
+        {
+          "label": "pierre apparente, bâti ancien de caractère",
+          "points": 10
+        },
+        {
+          "label": "cheminée / poêle à bois",
+          "points": 6
+        },
+        {
+          "label": "garage",
+          "points": 8
+        },
+        {
+          "label": "propre",
+          "points": 8
+        },
+        {
+          "label": "habitable, rafraîchissement cosmétique toléré",
+          "points": 5
+        },
+        {
+          "label": "jardin arboré et fleuri",
+          "points": 3
+        },
+        {
+          "label": "surface / pièces",
+          "points": 20
+        },
+        {
+          "label": "budget",
+          "points": 15
+        },
+        {
+          "label": "localisation",
+          "points": 15
+        }
+      ]
+    },
+    "createdAt": "2026-11-17T11:04:18.068Z"
+  },
+  {
+    "id": "a7f98db9-2478-4fa8-a9be-1b41ecdc33f6",
+    "url": "https://www.lesiteimmo.com/acheter/maison-5pieces/champniers-et-reilhac-24360/34175554",
+    "title": "Longère en pierres apparentes avec poutres d'origine et grange",
+    "source": "lesiteimmo",
+    "reason": "exclu depuis la page candidats",
+    "snapshot": {
+      "kind": "achat",
+      "price": 169000,
+      "rooms": "5 pièces, 2 chambres",
+      "score": 85,
+      "reasons": "Vérifiée en ligne. Pierres apparentes + poutres d'origine + grange de 150 m² + dépendances sur terrain arboré de 3 920 m² : exactement le bâti ancien de caractère que tu aimes. À noter : DPE F et travaux de rénovation à prévoir (projet à retaper accepté quand le bâti est beau) — fais vérifier assainissement/électricité.",
+      "surface": "160 m²",
+      "location": "Champniers-et-Reilhac (24360)",
+      "scoreDetails": null
+    },
+    "createdAt": "2026-11-17T11:05:02.529Z"
+  },
+  {
+    "id": "ece4996e-c3e2-4452-afcd-e0ef7c5b1e14",
+    "url": "https://www.lesiteimmo.com/acheter/maison-5pieces/cayrac-82440/34188226",
+    "title": "Maison de charme, grande terrasse vue champs, 4 069 m² arborés",
+    "source": "lesiteimmo",
+    "reason": "exclu depuis la page candidats",
+    "snapshot": {
+      "kind": "achat",
+      "price": 145000,
+      "rooms": "5 pièces, 4 chambres",
+      "score": 100,
+      "reasons": "Grande terrasse neuve avec vue dégagée sur les champs, poutres, tomettes anciennes et briques foraines, cheminée, double garage et DPE C. Défaut : la description ne détaille que 2 chambres alors que la fiche en annonce 4, et il y a peu de pierre apparente.",
+      "surface": "100 m²",
+      "location": "Cayrac (82440)",
+      "scoreDetails": [
+        {
+          "label": "terrasse avec vue dégagée sur campagne",
+          "points": 7
+        },
+        {
+          "label": "poutres et charpente apparentes",
+          "points": 7
+        },
+        {
+          "label": "les sols avec du cachet et de qualité",
+          "points": 6
+        },
+        {
+          "label": "cheminée / poêle à bois",
+          "points": 4
+        },
+        {
+          "label": "garage",
+          "points": 6
+        },
+        {
+          "label": "calme",
+          "points": 6
+        },
+        {
+          "label": "jardin arboré et fleuri",
+          "points": 5
+        },
+        {
+          "label": "habitable, rafraîchissement cosmétique toléré",
+          "points": 4
+        },
+        {
+          "label": "propre",
+          "points": 5
+        },
+        {
+          "label": "surface / pièces",
+          "points": 20
+        },
+        {
+          "label": "budget",
+          "points": 15
+        },
+        {
+          "label": "localisation",
+          "points": 15
+        }
+      ]
+    },
+    "createdAt": "2026-11-17T11:05:43.689Z"
+  },
+  {
+    "id": "4e104a23-28ac-4807-8a2b-b1ee44f292f4",
+    "url": "https://www.lesiteimmo.com/acheter/maison-4pieces/charroux-86250/34175155",
+    "title": "Maison en pierre rénovée avec grange, garage et jardin",
+    "source": "lesiteimmo",
+    "reason": "exclu depuis la page candidats",
+    "snapshot": {
+      "kind": "achat",
+      "price": 149950,
+      "rooms": "4 pièces, 2 chambres",
+      "score": 100,
+      "reasons": "Maison en pierre rénovée avec goût, avec garage, grange et un jardin de 1 000 m², à 6 km des commerces et du marché de Civray. Défaut : seulement 2 chambres annoncées et une seconde grange en ruine.",
+      "surface": "124 m²",
+      "location": "Charroux (86250)",
+      "scoreDetails": [
+        {
+          "label": "pierre apparente, bâti ancien de caractère",
+          "points": 12
+        },
+        {
+          "label": "garage",
+          "points": 10
+        },
+        {
+          "label": "grange et dépendances en pierre",
+          "points": 8
+        },
+        {
+          "label": "habitable, rafraîchissement cosmétique toléré",
+          "points": 8
+        },
+        {
+          "label": "propre",
+          "points": 4
+        },
+        {
+          "label": "jardin arboré et fleuri",
+          "points": 4
+        },
+        {
+          "label": "calme",
+          "points": 4
+        },
+        {
+          "label": "surface / pièces",
+          "points": 20
+        },
+        {
+          "label": "budget",
+          "points": 15
+        },
+        {
+          "label": "localisation",
+          "points": 15
+        }
+      ]
+    },
+    "createdAt": "2026-11-17T11:06:07.905Z"
+  },
+  {
+    "id": "34c72fc8-6da8-4665-bd25-1eb4715ef6ab",
+    "url": "https://www.lesiteimmo.com/acheter/maison-6pieces/montaut-les-creneaux-32810/34187706",
+    "title": "Propriété avec dépendances en pierre, parc arboré et piscine",
+    "source": "lesiteimmo",
+    "reason": "exclu depuis la page candidats",
+    "snapshot": {
+      "kind": "achat",
+      "price": 246515,
+      "rooms": "6 pièces, 5 chambres",
+      "score": 79,
+      "reasons": "Dépendances en pierre, parc arboré, grande terrasse surplombant la piscine, garage — jardin arboré et terrasse-pièce-de-vie matchés. Près d'Auch. Vente interactive (prix de départ, peut monter). Pierre du corps principal et vue à confirmer.",
+      "surface": "172 m²",
+      "location": "Montaut-les-Créneaux (32810), Gers",
+      "scoreDetails": [
+        {
+          "label": "corps de ferme / grange & dépendances en pierre",
+          "points": 14
+        },
+        {
+          "label": "jardin arboré & fleuri",
+          "points": 12
+        },
+        {
+          "label": "salon / terrasse extérieur aménagé",
+          "points": 10
+        },
+        {
+          "label": "piscine avec vue dégagée",
+          "points": 8
+        },
+        {
+          "label": "garage",
+          "points": 11
+        },
+        {
+          "label": "surface / pièces",
+          "points": 17
+        },
+        {
+          "label": "budget",
+          "points": 12
+        }
+      ]
+    },
+    "createdAt": "2026-11-17T11:28:26.457Z"
+  },
+  {
+    "id": "84857c94-c18c-4aa5-ab56-1683f93c71d1",
+    "url": "https://www.lesiteimmo.com/acheter/maison-5pieces/saint-pompain-79160/34193949",
+    "title": "Maison en pierre de 1850 rénovée, double garage, terrain arboré",
+    "source": "lesiteimmo",
+    "reason": "exclu depuis la page candidats",
+    "snapshot": {
+      "kind": "achat",
+      "price": 230000,
+      "rooms": "5 pièces, 3 chambres",
+      "score": 100,
+      "reasons": "Pierre et poutres apparentes, insert à bois, parquet massif, jardin arboré de 1 500 m², terrasse et double garage, avec une boulangerie dans le village. Défaut : quelques dépendances restent à rénover.",
+      "surface": "168 m²",
+      "location": "Saint-Pompain (79160)",
+      "scoreDetails": [
+        {
+          "label": "pierre apparente, bâti ancien de caractère",
+          "points": 8
+        },
+        {
+          "label": "poutres et charpente apparentes",
+          "points": 8
+        },
+        {
+          "label": "cheminée / poêle à bois",
+          "points": 4
+        },
+        {
+          "label": "les sols avec du cachet et de qualité",
+          "points": 6
+        },
+        {
+          "label": "jardin arboré et fleuri",
+          "points": 6
+        },
+        {
+          "label": "garage",
+          "points": 6
+        },
+        {
+          "label": "habitable, rafraîchissement cosmétique toléré",
+          "points": 4
+        },
+        {
+          "label": "calme",
+          "points": 6
+        },
+        {
+          "label": "grange et dépendances en pierre",
+          "points": 2
+        },
+        {
+          "label": "surface / pièces",
+          "points": 20
+        },
+        {
+          "label": "budget",
+          "points": 15
+        },
+        {
+          "label": "localisation",
+          "points": 15
+        }
+      ]
+    },
+    "createdAt": "2026-11-17T11:28:41.305Z"
+  },
+  {
+    "id": "cd4f7782-4593-4913-866b-ce48cd25110c",
+    "url": "https://www.lesiteimmo.com/acheter/maison-9pieces/blessac-23200/34099367",
+    "title": "Maison creusoise de caractère rénovée avec grange et écuries",
+    "source": "lesiteimmo",
+    "reason": "exclu depuis la page candidats",
+    "snapshot": {
+      "kind": "achat",
+      "price": 223650,
+      "rooms": "9 pièces, 4 chambres",
+      "score": 100,
+      "reasons": "Rénovation de qualité qui garde poutres et pierre apparentes, avec garage, grange, anciennes écuries et une cave voûtée, au calme près d'Aubusson. Défaut : le chauffage est au gaz plus un poêle à granulés, pas de vraie cheminée bois.",
+      "surface": "177 m²",
+      "location": "Blessac (23200)",
+      "scoreDetails": [
+        {
+          "label": "pierre apparente, bâti ancien de caractère",
+          "points": 8
+        },
+        {
+          "label": "poutres et charpente apparentes",
+          "points": 8
+        },
+        {
+          "label": "calme",
+          "points": 7
+        },
+        {
+          "label": "garage",
+          "points": 7
+        },
+        {
+          "label": "grange et dépendances en pierre",
+          "points": 4
+        },
+        {
+          "label": "habitable, rafraîchissement cosmétique toléré",
+          "points": 4
+        },
+        {
+          "label": "propre",
+          "points": 6
+        },
+        {
+          "label": "terrasse avec vue dégagée sur campagne",
+          "points": 3
+        },
+        {
+          "label": "jardin arboré et fleuri",
+          "points": 3
+        },
+        {
+          "label": "surface / pièces",
+          "points": 20
+        },
+        {
+          "label": "budget",
+          "points": 15
+        },
+        {
+          "label": "localisation",
+          "points": 15
+        }
+      ]
+    },
+    "createdAt": "2026-11-17T11:28:47.264Z"
+  },
+  {
+    "id": "30d97840-0f65-4fa9-9aff-8c57d212e457",
+    "url": "https://www.french-property.com/fr/bien-a-vendre/1668-1541",
+    "title": "Maison De Caractère Avec Parc De 3000 m²",
+    "source": "french-property",
+    "reason": "exclu depuis la page candidats",
+    "snapshot": {
+      "kind": "achat",
+      "price": 180200,
+      "rooms": "4 chambres",
+      "score": 100,
+      "reasons": "Maison de caractère en pierre dans un parc arboré clos de 3 000 m² avec vue imprenable, terrasse, piscine, garage, grange et poêle à bois, près du centre-ville. Défaut : des greniers restent à aménager.",
+      "surface": "220 m²",
+      "location": "Bellac (87300)",
+      "scoreDetails": [
+        {
+          "label": "pierre apparente, bâti ancien de caractère",
+          "points": 9
+        },
+        {
+          "label": "jardin arboré et fleuri",
+          "points": 8
+        },
+        {
+          "label": "terrasse avec vue dégagée sur campagne",
+          "points": 9
+        },
+        {
+          "label": "garage",
+          "points": 7
+        },
+        {
+          "label": "grange et dépendances en pierre",
+          "points": 5
+        },
+        {
+          "label": "cheminée / poêle à bois",
+          "points": 5
+        },
+        {
+          "label": "piscine avec vue sur la campagne",
+          "points": 5
+        },
+        {
+          "label": "habitable, rafraîchissement cosmétique toléré",
+          "points": 2
+        },
+        {
+          "label": "surface / pièces",
+          "points": 20
+        },
+        {
+          "label": "budget",
+          "points": 15
+        },
+        {
+          "label": "localisation",
+          "points": 15
+        }
+      ]
+    },
+    "createdAt": "2026-11-17T11:28:54.769Z"
+  },
+  {
+    "id": "de1a89e0-9015-474d-ab3d-573b87ff5f74",
+    "url": "https://www.lesiteimmo.com/acheter/maison-4pieces/la-bastide-pradines-12490/34156969",
+    "title": "Ancienne bergerie de caractère — voûtes, sol pierre, cheminée",
+    "source": "lesiteimmo",
+    "reason": "exclu depuis la page candidats",
+    "snapshot": {
+      "kind": "achat",
+      "price": 159000,
+      "rooms": "4 pièces, 2 chambres + bureau & mezzanine",
+      "score": 83,
+      "reasons": "Vérifiée en ligne. Ancienne bergerie à voûtes, sol en pierre de fréjal, cheminée, terrasse, jardin, vue dégagée, garage et caves : sols à cachet + pierre + vue + garage. Volume modeste (94 m² + mezzanine) et 2 chambres.",
+      "surface": "94 m²",
+      "location": "La Bastide-Pradines (12490)",
+      "scoreDetails": [
+        {
+          "label": "pierre apparente / bâti ancien de caractère",
+          "points": 22
+        },
+        {
+          "label": "les sols avec du cachet et de qualité",
+          "points": 9
+        },
+        {
+          "label": "terrasse & vue dégagée sur nature/campagne, calme",
+          "points": 18
+        },
+        {
+          "label": "cheminée / poêle à bois",
+          "points": 6
+        },
+        {
+          "label": "garage",
+          "points": 9
+        },
+        {
+          "label": "surface / pièces",
+          "points": 6
+        },
+        {
+          "label": "budget",
+          "points": 13
+        }
+      ]
+    },
+    "createdAt": "2026-11-17T11:29:07.411Z"
+  },
+  {
+    "id": "fc8d82b5-0392-4fa2-a691-0380858244fb",
+    "url": "https://www.lesiteimmo.com/acheter/maison-5pieces/castelfranc-46140/34179775",
+    "title": "Maison avec vue de premier plan sur la rivière Lot",
+    "source": "lesiteimmo",
+    "reason": "exclu depuis la page candidats",
+    "snapshot": {
+      "kind": "achat",
+      "price": 145000,
+      "rooms": "5 pièces, 4 chambres",
+      "score": 85,
+      "reasons": "Vérifiée en ligne. Vue de premier plan sur la rivière Lot, terrasse, jardin et grand garage, 131 m² / 4 chambres : vue dégagée sur l'eau + terrasse + garage. L'annonce la décrit en pierre (à confirmer à la visite).",
+      "surface": "131 m²",
+      "location": "Castelfranc (46140)",
+      "scoreDetails": null
+    },
+    "createdAt": "2026-11-17T11:29:14.918Z"
+  },
+  {
+    "id": "835d74e6-059e-4dab-918c-5bf3b9e43fbc",
+    "url": "https://www.lesiteimmo.com/acheter/maison-7pieces/cancon-47290/34155892",
+    "title": "Maison en pierre avec vue dominante, grange et pigeonnier",
+    "source": "lesiteimmo",
+    "reason": "exclu depuis la page candidats",
+    "snapshot": {
+      "kind": "achat",
+      "price": 199000,
+      "rooms": "7 pièces, 4 chambres",
+      "score": 84,
+      "reasons": "Vérifiée en ligne. Pierre, vue dominante sur le village, grange de 127 m², pigeonnier en pierre, hangar, cave, combles aménageables sur 8 715 m² : pierre + vue + dépendances. ⚠️ DPE F (crépi à piocher, énergie à reprendre).",
+      "surface": "127 m²",
+      "location": "Cancon (47290)",
+      "scoreDetails": [
+        {
+          "label": "pierre apparente / bâti ancien de caractère",
+          "points": 20
+        },
+        {
+          "label": "terrasse & vue dégagée sur nature/campagne, calme",
+          "points": 20
+        },
+        {
+          "label": "corps de ferme / grange & dépendances en pierre",
+          "points": 12
+        },
+        {
+          "label": "surface / pièces",
+          "points": 12
+        },
+        {
+          "label": "budget",
+          "points": 11
+        },
+        {
+          "label": "hôtel particulier / maison de caractère",
+          "points": 9
+        }
+      ]
+    },
+    "createdAt": "2026-11-17T11:29:26.586Z"
+  },
+  {
+    "id": "d3be7036-72bc-4ec6-b58c-09a0f75892c0",
+    "url": "https://www.lesiteimmo.com/acheter/maison-6pieces/mauvezin-32120/34206252",
+    "title": "Maison de ville de caractère avec jardin arboré, terrasse et double garage",
+    "source": "lesiteimmo",
+    "reason": "exclu depuis la page candidats",
+    "snapshot": {
+      "kind": "achat",
+      "price": 185000,
+      "rooms": "6 pièces, 4 chambres",
+      "score": 97,
+      "reasons": "Façade en pierre de taille, parquets, poutres, cheminée, jardin intime arboré, terrasse de 55 m² et double garage, avec boulangerie et marché couvert à deux pas. Défaut : l'annonce prévient que des travaux sont à prévoir, à chiffrer à la visite.",
+      "surface": "202 m²",
+      "location": "Mauvezin (32120)",
+      "scoreDetails": [
+        {
+          "label": "pierre apparente, bâti ancien de caractère",
+          "points": 8
+        },
+        {
+          "label": "poutres et charpente apparentes",
+          "points": 8
+        },
+        {
+          "label": "les sols avec du cachet et de qualité",
+          "points": 6
+        },
+        {
+          "label": "cheminée / poêle à bois",
+          "points": 4
+        },
+        {
+          "label": "garage",
+          "points": 6
+        },
+        {
+          "label": "jardin arboré et fleuri",
+          "points": 6
+        },
+        {
+          "label": "maison de ville historique à cour végétalisée",
+          "points": 5
+        },
+        {
+          "label": "calme",
+          "points": 5
+        },
+        {
+          "label": "salon extérieur aménagé en pièce de vie",
+          "points": 2
+        },
+        {
+          "label": "surface / pièces",
+          "points": 20
+        },
+        {
+          "label": "budget",
+          "points": 15
+        },
+        {
+          "label": "localisation",
+          "points": 15
+        },
+        {
+          "label": "travaux lourds sur réseaux (plomberie, chauffage)",
+          "points": -3
+        }
+      ]
+    },
+    "createdAt": "2026-11-17T11:32:10.616Z"
+  },
+  {
+    "id": "0fe4340d-3302-4afe-b522-ef60698a3f57",
+    "url": "https://www.lesiteimmo.com/acheter/maison-7pieces/mussidan-24400/33574465",
+    "title": "Demeure de caractère – 302 m² – 7 pièces – Parc de 2,7 hectares",
+    "source": "lesiteimmo",
+    "reason": "annonce sauvegardée exclue",
+    "snapshot": {
+      "kind": "achat",
+      "notes": "Maison construite à l'ancienne, avec des matériaux anciens (poutres, pierre de taille). Très belle cheminée Renaissance.",
+      "price": 440000,
+      "rooms": "7 pièces, 5 chambres",
+      "surface": "302 m²",
+      "dislikes": null,
+      "location": "Mussidan (24400)"
+    },
+    "createdAt": "2026-11-22T09:50:10.307Z"
+  },
+  {
+    "id": "f2cfcca7-1275-4594-b5bc-895a48187be2",
+    "url": "https://www.french-property.com/fr/bien-a-vendre/1687-237A",
+    "title": "Impressionnante maison ancienne en pierre avec jardin et vue",
+    "source": "french-property",
+    "reason": "exclu depuis la page candidats",
+    "snapshot": {
+      "kind": "achat",
+      "price": 199000,
+      "rooms": "4 chambres",
+      "score": 100,
+      "reasons": "Maison des XVIe-XVIIe siècles prête à emménager, avec poutres, pierres et niches, cheminée en pierre, jardin arboré sur deux niveaux, garage et cave, dans un quartier calme. Défaut : peu de photos en ligne, l'agence en envoie sur demande.",
+      "surface": "150 m²",
+      "location": "Saint-Séverin (16390)",
+      "scoreDetails": [
+        {
+          "label": "pierre apparente, bâti ancien de caractère",
+          "points": 9
+        },
+        {
+          "label": "poutres et charpente apparentes",
+          "points": 9
+        },
+        {
+          "label": "cheminée / poêle à bois",
+          "points": 5
+        },
+        {
+          "label": "garage",
+          "points": 7
+        },
+        {
+          "label": "jardin arboré et fleuri",
+          "points": 6
+        },
+        {
+          "label": "calme",
+          "points": 6
+        },
+        {
+          "label": "habitable, rafraîchissement cosmétique toléré",
+          "points": 5
+        },
+        {
+          "label": "les sols avec du cachet et de qualité",
+          "points": 3
+        },
+        {
+          "label": "surface / pièces",
+          "points": 20
+        },
+        {
+          "label": "budget",
+          "points": 15
+        },
+        {
+          "label": "localisation",
+          "points": 15
+        }
+      ]
+    },
+    "createdAt": "2026-11-22T09:51:15.160Z"
+  },
+  {
+    "id": "68037bf1-d446-4acb-8c75-188f169b84cb",
+    "url": "https://www.lesiteimmo.com/acheter/maison-5pieces/castelfranc-46140/34164846",
+    "title": "Maison en pierre atypique avec vue sur le Lot 132 m²",
+    "source": "lesiteimmo",
+    "reason": "exclu depuis la page candidats",
+    "snapshot": {
+      "kind": "achat",
+      "price": 145000,
+      "rooms": "5 pièces, 4 chambres",
+      "score": 99,
+      "reasons": "Maison en pierre atypique aux beaux volumes à Castelfranc, garage de 60 m², jardin et terrasse panoramique avec vue sur le Lot: fort cachet pierre, prix doux. Préférences fortes matchées : pierre apparente, terrasse & vue dégagée sur nature, fusion ancien + contemporain. Aucun défaut rédhibitoire.",
+      "surface": "132 m²",
+      "location": "Castelfranc (46140)",
+      "scoreDetails": [
+        {
+          "label": "pierre apparente / bâti ancien de caractère (calcaire blond du Quercy-Périgord, galets/moellons du Gers, pierre+brique marmandais)",
+          "points": 11
+        },
+        {
+          "label": "terrasse & vue dégagée sur nature/campagne, calme sans vis-à-vis",
+          "points": 11
+        },
+        {
+          "label": "fusion ancien + contemporain (baies vitrées noires esprit atelier, verrières)",
+          "points": 11
+        },
+        {
+          "label": "garage",
+          "points": 9
+        },
+        {
+          "label": "jardin arboré & fleuri, plantes grimpantes (glycine, rosiers, lavande, oliviers, figuiers)",
+          "points": 9
+        },
+        {
+          "label": "surface / pièces",
+          "points": 20
+        },
+        {
+          "label": "budget",
+          "points": 15
+        },
+        {
+          "label": "localisation",
+          "points": 13
+        }
+      ]
+    },
+    "createdAt": "2026-11-22T09:51:30.660Z"
+  },
+  {
+    "id": "d74d6401-d640-421c-b682-defb4d0210f5",
+    "url": "https://beauxvillages.com/fr/acheter/biens-a-vendre/bvi77275",
+    "title": "Maison traditionnelle en pierre avec logement indépendant 175 m²",
+    "source": "beauxvillages",
+    "reason": "exclu depuis la page candidats",
+    "snapshot": {
+      "kind": "achat",
+      "price": 267500,
+      "rooms": "8 pièces, 3 chambres + annexe",
+      "score": 89,
+      "reasons": "Maison traditionnelle en pierre à Bergerac avec poutres, cheminée, jardin clos et logement indépendant loué à l'année: cachet + revenu locatif, haut du budget. Préférences fortes matchées : pierre apparente, poutres & charpente apparentes, esprit grenier, jardin arboré & fleuri, plantes grimpantes. Aucun défaut rédhibitoire.",
+      "surface": "175 m²",
+      "location": "Bergerac (24100)",
+      "scoreDetails": [
+        {
+          "label": "pierre apparente / bâti ancien de caractère (calcaire blond du Quercy-Périgord, galets/moellons du Gers, pierre+brique marmandais)",
+          "points": 11
+        },
+        {
+          "label": "poutres & charpente apparentes, esprit grenier / combles aménagés",
+          "points": 11
+        },
+        {
+          "label": "jardin arboré & fleuri, plantes grimpantes (glycine, rosiers, lavande, oliviers, figuiers)",
+          "points": 9
+        },
+        {
+          "label": "maison de maître / bourgeoise (cheminées marbre, moulures, hauteur sous plafond)",
+          "points": 9
+        },
+        {
+          "label": "cheminée / poêle à bois",
+          "points": 7
+        },
+        {
+          "label": "surface / pièces",
+          "points": 20
+        },
+        {
+          "label": "budget",
+          "points": 9
+        },
+        {
+          "label": "localisation",
+          "points": 13
+        }
+      ]
+    },
+    "createdAt": "2026-11-22T09:53:59.347Z"
   }
 ]

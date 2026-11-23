@@ -1,1 +1,102 @@
-[]
+[
+  {
+    "id": "c4caa50d-0500-41ef-94ff-2a043e19ac6f",
+    "source": "generic",
+    "url": "https://www.lesiteimmo.com/acheter/maison-5pieces/lezay-79120/34206727",
+    "title": "Vente maison 5 pièces 162 m² à Lezay-79120 (169 500 €) | Le site immo",
+    "price": 169500,
+    "location": "Lezay",
+    "surface": "162 m²",
+    "rooms": null,
+    "description": "Vente maison 5 pièces 162 m² Lezay (79120). Fiche Id-SIT184705 : Cette charmante maison en pierre offre un cadre de vie plein de caractère. Elle comprend trois chambres et deux salles d'eau, ainsi que",
+    "photos": [
+      "https://media.studio-net.fr/biens/34206727/x6af719359f2a0?w=1504&h=1024&q=85",
+      "https://media.studio-net.fr/biens/34206727/x6af719359f2a2?w=704&h=458&q=80",
+      "https://media.studio-net.fr/biens/34206727/x6af719359f2a5?w=704&h=458&q=80"
+    ],
+    "notes": "j'aime le style longère et le peu de proximité avec un voisinage le jardin très simple et peu aménagé",
+    "dislikes": "faudra tout refaire sdb cuisine sont de la grosses daube et la salle rez de chaussée ressemble à un garage",
+    "kind": "achat",
+    "status": null,
+    "priceHistory": null,
+    "lastCheckedAt": "2026-11-23T09:48:30.267Z",
+    "gone": false,
+    "raw": {
+      "host": "lesiteimmo.com",
+      "jsonLd": [
+        {
+          "name": "Vente maison 5 pièces 162 m² Lezay (79120)",
+          "@type": "Product",
+          "image": "https://media.studio-net.fr/biens/34206727/x6af719359f2a0",
+          "offers": {
+            "url": "https://www.lesiteimmo.com/acheter/maison-5pieces/lezay-79120/34206727",
+            "@type": "Offer",
+            "price": 169500,
+            "availability": "https://schema.org/InStock",
+            "priceCurrency": "EUR"
+          },
+          "@context": "https://schema.org",
+          "description": "Vente maison 5 pièces 162 m² Lezay (79120). Fiche Id-SIT184705 : Cette charmante maison en pierre offre un cadre de vie plein de caractère. Elle comprend trois chambres et deux salles d'eau, ainsi que"
+        },
+        {
+          "@type": "Accommodation",
+          "address": {
+            "@type": "PostalAddress",
+            "postalCode": "79120",
+            "addressLocality": "Lezay"
+          },
+          "@context": "https://schema.org",
+          "floorSize": {
+            "@type": "QuantitativeValue",
+            "value": 162,
+            "unitCode": "MTK"
+          },
+          "numberOfRooms": 5
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@context": "https://schema.org",
+          "itemListElement": [
+            {
+              "item": "https://www.lesiteimmo.com/",
+              "name": "Accueil",
+              "@type": "ListItem",
+              "position": 1
+            },
+            {
+              "item": "https://www.lesiteimmo.com/acheter/maison-5pieces",
+              "name": "France",
+              "@type": "ListItem",
+              "position": 2
+            },
+            {
+              "item": "https://www.lesiteimmo.com/acheter/maison-5pieces/nouvelle-aquitaine",
+              "name": "Nouvelle-Aquitaine",
+              "@type": "ListItem",
+              "position": 3
+            },
+            {
+              "item": "https://www.lesiteimmo.com/acheter/maison-5pieces/deux-sevres-79",
+              "name": "Deux-Sèvres",
+              "@type": "ListItem",
+              "position": 4
+            },
+            {
+              "item": "https://www.lesiteimmo.com/acheter/maison-5pieces/lezay-79120",
+              "name": "Lezay",
+              "@type": "ListItem",
+              "position": 5
+            },
+            {
+              "item": "https://www.lesiteimmo.com/acheter/maison-5pieces/lezay-79120/34206727",
+              "name": "Maison · 5 pièces · 162 m²",
+              "@type": "ListItem",
+              "position": 6
+            }
+          ]
+        }
+      ]
+    },
+    "createdAt": "2026-11-22T09:56:57.836Z"
+  }
+]
